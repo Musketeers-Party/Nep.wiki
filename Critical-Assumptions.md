@@ -6,12 +6,14 @@ Tài liệu này tổng hợp và đánh giá các giả định (assumptions) c
 *   **Độ chính xác GPS:** GPS trên các thiết bị di động phổ thông có đủ độ chính xác và ổn định để nhận diện người dùng trong bán kính 15–20 mét, ngay cả trong môi trường đô thị dày đặc (hẻm hẹp, chung cư cao tầng) mà không gây ra sai số làm gián đoạn trải nghiệm mở khóa.
 *   **Rào cản vật lý:** Người dùng sẵn sàng đánh đổi công sức, đi bộ chệch khỏi lộ trình thông thường (khoảng 200m – 300m) để tiếp cận chính xác tọa độ yêu cầu nhằm mở khóa một thông điệp bí ẩn.
 
-### 1.2. Bài toán Khởi động lạnh (Cold-start)
+### 1.2. Bài toán Khởi đầu
+
+`Vạn sự khởi đầu nan, gian nan bắt đầu nản`
+
 *   **Giá trị ban đầu:** Những người dùng đầu tiên (early adopters) vẫn sẽ tìm thấy động lực để mở ứng dụng, tương tác và chủ động ghim các "Gems" (lời nhắn) mới tại khu vực của họ, ngay cả khi bản đồ ban đầu gần như trống rỗng và có rất ít nội dung để khám phá.
 *   **Sự kiên nhẫn:** Người dùng sẽ không xóa ứng dụng ngay trong tuần đầu tiên nếu họ không tìm thấy bất kỳ lời nhắn nào xung quanh vị trí của mình.
 
 ### 1.3. Giao tiếp và Tương tác (Communication & Interaction)
-*   **Giao tiếp qua khuôn mẫu:** Hệ thống ghép từ (Template-based Messaging) cung cấp đủ sự tự do và linh hoạt để người dùng diễn đạt các thông điệp có ý nghĩa, mà không khiến họ cảm thấy bức bối vì thiếu tính năng gõ văn bản tự do.
 *   **Kiểm duyệt cộng đồng:** Cơ chế đánh giá (Appraisal system - Good/Trap) kết hợp với vòng đời 24 giờ là đủ mạnh để cộng đồng tự điều chỉnh chất lượng nội dung, loại bỏ các tin nhắn rác mà không cần hệ thống kiểm duyệt bằng AI hoặc con người phức tạp.
 
 ### 1.4. Động lực, An toàn và Quyền riêng tư (Motivation, Safety & Privacy)
