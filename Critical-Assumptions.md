@@ -2,7 +2,7 @@ Tài liệu này tổng hợp và đánh giá các giả định (assumptions) c
 
 ## 1. Các Giả định Cốt lõi
 
-### 1.1. Tính khả thi trong môi trường vật lý (Physical-world Feasibility)
+### 1.1. Tính khả thi trong môi trường vật lý
 *   **Độ chính xác GPS:** GPS trên các thiết bị di động phổ thông có đủ độ chính xác và ổn định để nhận diện người dùng trong bán kính 15–20 mét, ngay cả trong môi trường đô thị dày đặc (hẻm hẹp, chung cư cao tầng) mà không gây ra sai số làm gián đoạn trải nghiệm mở khóa.
 *   **Rào cản vật lý:** Người dùng sẵn sàng đánh đổi công sức, đi bộ chệch khỏi lộ trình thông thường (khoảng 200m – 300m) để tiếp cận chính xác tọa độ yêu cầu nhằm mở khóa một thông điệp bí ẩn.
 
@@ -13,8 +13,8 @@ Tài liệu này tổng hợp và đánh giá các giả định (assumptions) c
 *   **Giá trị ban đầu:** Những người dùng đầu tiên (early adopters) vẫn sẽ tìm thấy động lực để mở ứng dụng, tương tác và chủ động ghim các "Gems" (lời nhắn) mới tại khu vực của họ, ngay cả khi bản đồ ban đầu gần như trống rỗng và có rất ít nội dung để khám phá.
 *   **Sự kiên nhẫn:** Người dùng sẽ không xóa ứng dụng ngay trong tuần đầu tiên nếu họ không tìm thấy bất kỳ lời nhắn nào xung quanh vị trí của mình.
 
-### 1.3. Giao tiếp và Tương tác (Communication & Interaction)
-*   **Kiểm duyệt cộng đồng:** Cơ chế đánh giá (Appraisal system - Good/Trap) kết hợp với vòng đời 24 giờ là đủ mạnh để cộng đồng tự điều chỉnh chất lượng nội dung, loại bỏ các tin nhắn rác mà không cần hệ thống kiểm duyệt bằng AI hoặc con người phức tạp.
+### 1.3. Giao tiếp và Tương tác
+*   **Kiểm duyệt cộng đồng:** Cơ chế đánh giá (Good/Trap) kết hợp với vòng đời 24 giờ là đủ mạnh để cộng đồng tự điều chỉnh chất lượng nội dung, loại bỏ các tin nhắn rác mà không cần hệ thống kiểm duyệt bằng AI hoặc con người phức tạp.
 
 ### 1.4. Động lực, An toàn và Quyền riêng tư (Motivation, Safety & Privacy)
 *   **Động lực khám phá:** Sự tò mò về một địa điểm "ẩn" mạnh hơn thói quen đi đến các quán cà phê hoặc tuyến đường quen thuộc vào dịp cuối tuần.
@@ -23,14 +23,14 @@ Tài liệu này tổng hợp và đánh giá các giả định (assumptions) c
 
 ## 2. Đánh giá Mức độ Tác động và Độ bất định
 
-Bảng dưới đây ước tính mức độ Tác động (Impact - Hậu quả nếu giả định sai) và Độ bất định (Uncertainty - Mức độ thiếu dữ liệu thực tế hiện tại), từ đó đưa ra thứ tự ưu tiên kiểm chứng.
+Bảng dưới đây ước tính mức độ Tác động (Hậu quả nếu giả định sai) và Độ bất định (Mức độ thiếu dữ liệu thực tế hiện tại), từ đó đưa ra thứ tự ưu tiên kiểm chứng.
 
 | ID | Nhóm Giả định | Giả định cụ thể | Tác động | Độ bất định | Mức độ Ưu tiên |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **A1** | **Vật lý** | Người dùng sẵn sàng đi chệch lộ trình 200m - 300m để mở khóa. | Rất Cao | Cao | **1 (Cao nhất)** |
 | **A2** | **Cold-start** | Người dùng mới vẫn tương tác dù bản đồ có rất ít "Gems". | Rất Cao | Cao | **2 (Cao)** |
 | **A3** | **Vật lý** | Sai số GPS đô thị không làm hỏng cơ chế mở khóa bán kính 20m. | Cao | Trung bình | **3 (Trung bình)** |
-| **A4** | **Giao tiếp** | Hệ thống "Ghép từ" đủ để biểu đạt thông điệp và giữ chân user. | Cao | Trung bình | **4 (Trung bình)** |
+| **A4** | **Giao tiếp** | Hệ thống kiểm duyệt chất lượng cao. | Cao | Trung bình | **4 (Trung bình)** |
 | **A5** | **An toàn** | Người dùng cảm thấy an toàn khi đi theo tọa độ lạ. | Cao | Cao | **5 (Trung bình)** |
 | **A6** | **Quyền riêng tư**| Người dùng sẵn sàng cấp quyền Location để chơi game. | Trung bình | Thấp | **6 (Thấp)** |
 
