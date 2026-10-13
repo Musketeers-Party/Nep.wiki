@@ -2,7 +2,7 @@ Tài liệu này phân tích năm sản phẩm và cơ chế tương tác tiêu 
 
 ---
 
-## 1. Bảng Phân tích Chi tiết các Giải pháp Tham chiếu
+## 1. Bảng Phân tích Chi tiết các giải pháp đã có
 
 | Giải pháp | Cơ chế cốt lõi | Điểm mạnh | Hạn chế | Bài học & Đóng góp cho Nép |
 | :--- | :--- | :--- | :--- | :--- |
@@ -26,7 +26,7 @@ Tài liệu này phân tích năm sản phẩm và cơ chế tương tác tiêu 
 | **Phụ thuộc vật thể vật lý** | Không | Không | Có (Hộp cache) | Không | Không | **Không (Hoàn toàn số hóa)** |
 | **Nội dung tạm thời (24h)** | Không | Không | Không | Không | Có | **Có (Tự biến mất sau 24h)** |
 
-> **Định vị của Nép:** Nép nằm ở giao điểm của ba trụ cột:
+> **Định vị của Nép:** nằm ở giữa 3 tính năng
 > 1. **Location-based Discovery:** Khám phá gắn với tọa độ thực tế.
 > 2. **Asynchronous Social Interaction:** Giao tiếp gián tiếp qua không gian giữa những người chưa từng gặp nhau.
 > 3. **Curiosity-driven Exploration:** Nội dung bí ẩn chỉ được giải mã khi thực sự đặt chân đến nơi.
