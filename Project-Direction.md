@@ -1,256 +1,138 @@
-## 1. Tổng quan
+## 1. Purpose and scope
 
-Nép là ứng dụng khám phá đô thị dựa trên vị trí địa lý. Người dùng có thể để lại và tìm những lời nhắn ẩn danh được gắn với tọa độ GPS thực tế. Để mở khóa một lời nhắn, người dùng cần đến gần vị trí đó trong bán kính khoảng 15–20 m.
+Tài liệu này xác định vấn đề sản phẩm Nép hướng đến, nhóm người dùng mục tiêu, bối cảnh sử dụng và định hướng giải pháp ở giai đoạn hiện tại. Những phát biểu về nhu cầu và hành vi được trình bày như giả thuyết sản phẩm, trừ khi có bằng chứng cụ thể hỗ trợ. Các giả thuyết cần kiểm chứng, phương pháp thu thập bằng chứng và tiêu chí ra quyết định sẽ được quản lý chi tiết trong phần **Critical Assumptions & Evidence Plan** và **User / Market Research & Evidence Quality** của tài liệu dự án.
 
-Các lời nhắn tồn tại trong 24 giờ. Cộng đồng có thể đánh giá nội dung là Good hoặc Trap, qua đó tham gia vào cơ chế sàng lọc nội dung.
+## 2. Product overview
 
-Nép hướng đến việc biến khám phá thành phố thành một trải nghiệm tìm kiếm trực tiếp: người dùng di chuyển đến vị trí, mở khóa lời nhắn và khám phá những dấu vết do cộng đồng để lại.
+Nép là ứng dụng khám phá đô thị dựa trên vị trí địa lý. Người dùng có thể để lại và tìm các lời nhắn ẩn danh gắn với tọa độ GPS. Lời nhắn chỉ mở khóa khi người dùng đến trong bán kính khoảng **15–20 m**; mỗi lời nhắn tồn tại trong **24 giờ**. Người dùng có thể đánh giá nội dung là **Good** hoặc **Trap**, tạo cơ chế phản hồi cộng đồng đối với các lời nhắn.
 
-### Định hướng cốt lõi
+Khác với trải nghiệm tìm kiếm địa điểm chỉ dựa trên thông tin hiển thị từ xa, Nép đề xuất một hành trình trong đó thông tin được khám phá tại địa điểm thực tế. Giá trị của sản phẩm vì vậy phụ thuộc vào hai điều kiện: nội dung phải đủ hấp dẫn để thúc đẩy hành động di chuyển, và mật độ/chất lượng lời nhắn phải đủ để trải nghiệm không trở nên rỗng hoặc gây thất vọng.
 
-Biến sự tò mò thành hành vi khám phá đô thị thực tế, giúp người dùng có lý do để bước ra khỏi những hành trình quen thuộc và khám phá những điều có thể bỏ lỡ trong thành phố.
+## 3. Problem definition
 
-## 2. Problem Space
+### 3.1. Bối cảnh vấn đề
 
-### 2.1. Vòng lặp khám phá đô thị
+Người trẻ tại khu vực đô thị có thể lựa chọn các hoạt động giải trí và địa điểm quen thuộc vì tính tiện lợi, thói quen hoặc hạn chế về thời gian. Khi muốn tìm một trải nghiệm mới, họ có thể tham khảo mạng xã hội, lời giới thiệu từ người quen hoặc ứng dụng bản đồ. Tuy nhiên, các nguồn này phục vụ những mục đích khác nhau: mạng xã hội cung cấp nội dung và đánh giá nhưng người dùng có thể khó xác định mức độ đáng tin; bản đồ hỗ trợ định vị và tìm kiếm nhưng không nhất thiết tạo ra động lực khám phá ngoài nhu cầu đã có.
 
-Một số người trẻ có thể thường xuyên ra ngoài vào thời gian rảnh nhưng vẫn chủ yếu lui tới các quán cà phê, con đường và khu vực quen thuộc. Những lựa chọn này có thể xuất phát từ thói quen, sự tiện lợi hoặc việc thiếu một gợi ý đủ hấp dẫn để thử điều mới.
+Vấn đề mà Nép đặt ra không phải là thiếu thông tin địa điểm nói chung. Giả thuyết cụ thể hơn là **người dùng đôi khi thiếu một động lực đủ hấp dẫn và gắn với không gian thực tế để thử khám phá ngoài lựa chọn quen thuộc**. Đây là giả thuyết cần được kiểm chứng qua hành vi lựa chọn điểm đến và hành vi di chuyển thực tế.
 
-Hệ quả giả định là phạm vi trải nghiệm thực tế của người dùng không phản ánh hết sự đa dạng của thành phố; những góc nhỏ thú vị có thể chưa được khám phá.
+### 3.2. Các thành phần của vấn đề
 
-### 2.2. Hạn chế của cách khám phá hiện tại
+| Thành phần | Mô tả | Trạng thái bằng chứng |
+|---|---|---|
+| Hành vi hiện tại | Người dùng có thể quay lại địa điểm quen thuộc hoặc tìm gợi ý qua mạng xã hội và bản đồ. | Cần xác minh theo các tình huống gần đây, không suy ra chỉ từ mức độ đồng tình với khảo sát. |
+| Khó khăn | Gợi ý có thể thiếu độ tin cậy hoặc không đủ hấp dẫn để người dùng thay đổi kế hoạch. | Khảo sát ban đầu ghi nhận lo ngại về độ tin cậy và sự an toàn; mẫu chưa đại diện cho toàn bộ nhóm mục tiêu. |
+| Nhu cầu tiềm năng | Có một lý do khám phá cụ thể, tương tác và gắn với địa điểm thật. | Là giả thuyết định hướng sản phẩm; chưa được xác nhận bằng hành vi sử dụng Nép. |
+| Hệ quả có thể có | Người dùng tiếp tục chọn lộ trình quen thuộc và ít thử các địa điểm chưa biết. | Cần kiểm chứng qua phỏng vấn hành vi và thử nghiệm thực địa. |
 
-- **Review khó kiểm chứng:** Nội dung trên mạng xã hội có thể khó đánh giá độ tin cậy hoặc chịu ảnh hưởng của yếu tố thương mại.
-- **Bản đồ thiên về định vị:** Bản đồ truyền thống hỗ trợ tìm đường và địa điểm, nhưng chưa chắc tạo ra động lực khám phá.
-- **Thiếu động lực hành động:** Khi không có mục tiêu cụ thể hoặc yếu tố khơi gợi tò mò, người dùng có thể tiếp tục chọn những nơi quen thuộc.
+### 3.3. Problem statement
 
-### 2.3. Khoảng trống sản phẩm
+**Người trẻ 18–30 tuổi sống, học hoặc làm việc tại TP.HCM và khu vực lân cận, khi tìm hoạt động hoặc địa điểm để khám phá trong thời gian rảnh và các chuyến đi thường ngày, có thể tiếp tục chọn những nơi quen thuộc vì các cách tìm kiếm hiện tại chưa luôn tạo đủ động lực để họ đến một nơi chưa biết hoặc khó đánh giá trước trải nghiệm tại đó.**
 
-Nép đặt giả thuyết rằng người dùng cần một lý do đủ hấp dẫn để chủ động di chuyển và khám phá, thay vì chỉ tiếp nhận thông tin địa điểm từ xa.
+Họ có thể cần một cách khám phá mang tính tương tác, khơi gợi tò mò và gắn với không gian thực tế, qua đó có lý do cụ thể để thử một điểm đến mới. Nép giả định rằng lời nhắn ẩn danh chỉ có thể mở khóa tại tọa độ sẽ cung cấp động lực đó; hiệu quả của cơ chế này cần được đánh giá bằng hành vi thực tế.
 
-Lời nhắn ẩn danh gắn với tọa độ tạo ra một mục tiêu cụ thể: tìm đến vị trí, mở khóa lời nhắn và khám phá nội dung do người khác để lại.
+## 4. Target users
 
-## 3. Target Users
-
-### 3.1. Target user hiện tại
+### 4.1. Định nghĩa nhóm mục tiêu
 
 **Người trẻ 18–30 tuổi sống, học hoặc làm việc tại TP.HCM và khu vực lân cận, có smartphone và kết nối internet khi ra ngoài.**
 
-Đây là phạm vi người dùng mục tiêu hiện tại của Nép. Các đặc điểm dưới đây mô tả bối cảnh cần nghiên cứu, không phải điều kiện bắt buộc mà mọi người dùng đều phải có:
+Đây là phạm vi mục tiêu hiện tại, dựa trên định hướng dự án; chưa phải phân khúc đã được xác thực đầy đủ. Các đặc điểm về sở thích khám phá, tần suất đi bộ, nhu cầu tìm địa điểm mới hoặc mức độ sẵn sàng chia sẻ vị trí không được xem là điều kiện bắt buộc của nhóm mục tiêu. Chúng là các biến cần nghiên cứu để xác định ai có nhu cầu phù hợp nhất với Nép.
 
-- **Bối cảnh sử dụng:** Khi ra ngoài để đi học, đi làm, gặp bạn bè, đi cà phê, ăn uống hoặc có thời gian rảnh.
-- **Hành vi liên quan:** Có thể tìm địa điểm mới, đi bộ trong một khu vực hoặc lựa chọn những nơi quen thuộc vì thuận tiện.
-- **Nhu cầu tiềm năng:** Tìm được điều thú vị ở gần mình, có thêm lý do khám phá ngoài lộ trình thường ngày và tiếp cận gợi ý địa điểm theo cách tương tác hơn.
-- **Điều kiện sử dụng sản phẩm:** Có smartphone và internet khi ra ngoài; sẵn sàng cân nhắc quyền truy cập vị trí để mở khóa nội dung gắn với GPS.
-- **Rào cản cần nghiên cứu:** Khoảng cách phải di chuyển, mức độ hấp dẫn và đáng tin của lời nhắn, an toàn cá nhân, quyền riêng tư vị trí, thời tiết và mật độ nội dung tại khu vực.
+### 4.2. Bối cảnh và hành vi liên quan
 
-### 3.2. Các nhóm hành vi cần đại diện trong nghiên cứu
+Người dùng mục tiêu có thể sử dụng Nép trong những tình huống thường ngày như đi học, đi làm, gặp bạn bè, đi cà phê, ăn uống, đi dạo hoặc có thời gian rảnh. Mức độ phù hợp của sản phẩm có thể khác nhau theo mục đích chuyến đi, thời gian sẵn có, khoảng cách đến điểm khám phá, việc đi một mình hay đi cùng người khác và mật độ lời nhắn trong khu vực.
 
-Không thu hẹp target user thành sinh viên hoặc người vốn thích đi bộ. Trong khảo sát hiện có, 59/70 người trả lời là sinh viên và 62/70 người thuộc nhóm 18–22 tuổi; vì vậy dữ liệu hiện tại phản ánh nhóm này rõ hơn các nhóm còn lại trong phạm vi 18–30 tuổi.
+Hành vi hiện tại cần được khảo sát thay vì mặc định đồng nhất. Một số người có thể chủ động tìm địa điểm mới thông qua mạng xã hội hoặc bản đồ; số khác có thể ưu tiên nơi quen thuộc vì tiện lợi hoặc ít rủi ro hơn. Nghiên cứu cần xác định Nép bổ sung giá trị cho các hành vi này ở tình huống nào, thay vì giả định mọi người trẻ đều muốn khám phá theo cùng một cách.
 
-Để tránh thiết kế sản phẩm chỉ phù hợp với một nhóm hẹp, nghiên cứu tiếp theo nên tuyển người trong cùng phạm vi mục tiêu nhưng có bối cảnh khác nhau:
+### 4.3. Các chiều phân nhóm phục vụ nghiên cứu
 
-1. **Sinh viên:** Sống hoặc học tại TP.HCM và khu vực lân cận; thường di chuyển quanh trường, khu ăn uống hoặc khu vui chơi.
-2. **Người trẻ đã đi làm:** Sống hoặc làm việc tại khu vực mục tiêu; có thể khám phá vào giờ nghỉ, sau giờ làm hoặc cuối tuần.
-3. **Người thường tìm địa điểm mới:** Chủ động tìm quán ăn, quán cà phê hoặc trải nghiệm mới; giúp kiểm tra Nép có bổ sung giá trị so với cách khám phá hiện tại hay không.
-4. **Người ít đi bộ hoặc thường chọn nơi quen thuộc:** Giúp xác định liệu Nép có thể tạo động lực khám phá cho người không vốn có thói quen đi bộ hay không.
+Để bao quát phạm vi 18–30 tuổi mà không tạo ra các persona thiếu căn cứ, việc tuyển mẫu nên xem xét các chiều sau:
 
-Các nhóm trên có thể giao nhau; đây là góc nhìn để tuyển mẫu và so sánh hành vi, không phải bốn persona độc lập.
+- **Giai đoạn cuộc sống:** sinh viên và người đã đi làm.
+- **Hành vi khám phá:** thường chủ động tìm địa điểm mới và thường chọn địa điểm quen thuộc.
+- **Bối cảnh di chuyển:** đi bộ trong khu vực quen thuộc, di chuyển theo một điểm đến có sẵn, hoặc có thời gian linh hoạt để khám phá.
+- **Bối cảnh xã hội:** thường đi một mình hoặc đi cùng bạn bè.
+- **Mức độ sẵn sàng sử dụng vị trí:** thoải mái chia sẻ vị trí khi ứng dụng đang mở, còn do dự, hoặc không muốn cấp quyền vị trí.
 
-### 3.3. Cách sử dụng kết quả khảo sát hiện tại
+Các chiều này có thể giao nhau; mục đích là phát hiện khác biệt về nhu cầu và rào cản, không phải khẳng định sẵn rằng mỗi nhóm có một nhu cầu riêng.
 
-Khảo sát 70 lượt trả lời cung cấp tín hiệu ban đầu rằng nhiều người tham gia đã tìm hoặc đến địa điểm mới gần đây; điểm hứng thú với việc đi bộ để khám phá địa điểm cũng cao hơn điểm hứng thú đi bộ chỉ để đọc lời nhắn. Đồng thời, an toàn cá nhân, việc đến nơi không có gì đáng xem, ngại đi một mình, độ tin cậy nội dung và quyền riêng tư vị trí là những rào cản cần chú ý.
+### 4.4. Phạm vi và giới hạn bằng chứng hiện có
 
-Tuy nhiên, mẫu khảo sát tập trung vào sinh viên và nhóm tuổi 18–22. Vì thế, không dùng khảo sát này để kết luận rằng toàn bộ nhóm 18–30 có cùng nhu cầu, hoặc rằng người dùng sẽ thực sự di chuyển và quay lại dùng Nép. Các điểm đó cần được kiểm chứng bằng phỏng vấn theo hành vi gần đây và thử nghiệm thực địa.
+Khảo sát ban đầu có **70 lượt trả lời**; trong đó **59/70 là sinh viên** và **62/70 thuộc nhóm tuổi 18–22**. Có **60/70 người** cho biết đã tìm hoặc đến địa điểm ăn uống/vui chơi mới trong tháng gần đây. Điểm trung bình tự khai về hứng thú đi bộ để khám phá địa điểm là **3,54/5**, cao hơn hứng thú đi bộ chỉ để đọc lời nhắn (**3,30/5**). An toàn cá nhân, khả năng đến nơi không có gì đáng xem, ngại đi một mình, độ tin cậy nội dung và quyền riêng tư vị trí cũng xuất hiện như các rào cản cần chú ý.
 
-## 4. Problem Context
+Các kết quả này là tín hiệu định hướng, không phải bằng chứng đại diện cho toàn bộ người trẻ 18–30 tuổi tại TP.HCM và khu vực lân cận. Chúng phản ánh ý định và nhận thức được tự khai, chưa chứng minh rằng người dùng sẽ di chuyển đến điểm GPS, thấy lời nhắn có giá trị hoặc quay lại sử dụng. Vì mẫu tập trung vào sinh viên và nhóm tuổi trẻ hơn, nghiên cứu tiếp theo cần chủ động tuyển thêm người đã đi làm và những người có mức độ khám phá khác nhau.
 
-| Yếu tố | Mô tả |
+## 5. Usage context and current alternatives
+
+### 5.1. Tình huống sử dụng cần ưu tiên nghiên cứu
+
+| Bối cảnh | Hành vi hiện tại cần tìm hiểu | Câu hỏi sản phẩm |
+|---|---|---|
+| Có thời gian rảnh hoặc cuối tuần | Chọn hoạt động, tìm địa điểm hoặc quay lại nơi quen thuộc. | Nép có tạo được động lực đủ mạnh để thử một điểm mới không? |
+| Đang ở gần cụm quán ăn, cà phê hoặc khu sinh hoạt | Tìm gợi ý trên bản đồ/mạng xã hội hoặc quyết định theo thói quen. | Nội dung gắn với vị trí có hữu ích khi người dùng đã ở gần đó không? |
+| Đi cùng bạn bè | Tham khảo ý kiến nhau hoặc chọn nơi đã biết. | Khám phá qua Nép có phù hợp với trải nghiệm cá nhân hay hoạt động chung? |
+| Đi một mình hoặc có thời gian hạn chế | Ưu tiên an toàn, thuận tiện và điểm đến dễ dự đoán. | Khoảng cách, thông tin trước khi đi và cách xử lý rủi ro ảnh hưởng quyết định ra sao? |
+
+Các bối cảnh trên là tình huống cần nghiên cứu, không phải khẳng định rằng đây là thời điểm sử dụng phổ biến nhất. Việc lựa chọn bối cảnh MVP nên dựa trên bằng chứng về hành vi gần đây, khả năng tiếp cận người dùng và điều kiện thử nghiệm an toàn.
+
+### 5.2. Cách người dùng có thể giải quyết nhu cầu hiện tại
+
+Các phương án hiện tại cần được xem là lựa chọn thay thế cạnh tranh với Nép:
+
+- **Mạng xã hội và nội dung review:** dùng để tìm cảm hứng, xem hình ảnh, đọc trải nghiệm và đánh giá của người khác.
+- **Ứng dụng bản đồ:** dùng để tìm địa điểm, xem vị trí, đánh giá, giờ hoạt động và chỉ đường.
+- **Lời giới thiệu từ bạn bè:** dựa vào trải nghiệm của người quen hoặc lựa chọn nhóm đã thống nhất.
+- **Thói quen cá nhân:** quay lại nơi đã biết khi ưu tiên sự tiện lợi, chi phí thấp hoặc độ chắc chắn.
+
+Ở giai đoạn này, chưa đủ bằng chứng để kết luận các phương án trên không đáp ứng nhu cầu. Câu hỏi nghiên cứu phù hợp hơn là **trong tình huống nào các phương án hiện tại chưa đủ, và Nép có cung cấp một lợi ích bổ sung khiến người dùng thay đổi hành vi hay không**. So sánh chi tiết về chức năng và thị trường thuộc phần *Existing Solutions & Alternatives*.
+
+## 6. Product direction
+
+### 6.1. Định hướng
+
+**Nép hướng đến việc biến sự tò mò thành hành vi khám phá đô thị thực tế bằng các lời nhắn ẩn danh gắn với tọa độ địa lý.**
+
+Định hướng này đặt hành động khám phá tại địa điểm thật làm trung tâm. Bản đồ là phương tiện tìm điểm; lời nhắn là nội dung tạo tò mò; cơ chế mở khóa GPS liên kết trải nghiệm số với di chuyển ngoài đời; đóng góp và đánh giá cộng đồng hỗ trợ hình thành nguồn nội dung theo thời gian.
+
+### 6.2. Logic giá trị sản phẩm
+
+| Thành phần sản phẩm | Vai trò dự kiến | Giả thuyết cần xác thực |
+|---|---|---|
+| Gems trên bản đồ | Hiển thị cơ hội khám phá và khơi gợi câu hỏi về điểm đến. | Người dùng có hiểu và muốn tìm các điểm được hiển thị không? |
+| Mở khóa trong bán kính 15–20 m | Gắn việc tiếp cận nội dung với vị trí thực tế. | Giá trị nội dung có đủ bù đắp công sức di chuyển không? |
+| Lời nhắn ẩn danh | Tạo yếu tố bất ngờ và cho phép cộng đồng để lại dấu vết. | Nội dung có hữu ích, thú vị và an toàn không? |
+| Thời hạn 24 giờ | Tạo tính tạm thời cho nội dung. | Tính tạm thời có làm tăng khám phá hay chỉ làm giảm khả năng tiếp cận nội dung? |
+| Đánh giá Good/Trap | Cho phép người dùng phản hồi chất lượng nội dung. | Người dùng có đánh giá nhất quán và cơ chế này có giảm nội dung kém chất lượng không? |
+| Giao diện Dark Mode tối giản | Hạn chế nhiễu thị giác và tập trung vào các điểm khám phá. | Thiết kế có cải thiện khả năng hiểu và sử dụng bản đồ không? |
+
+### 6.3. Nguyên tắc định hướng
+
+1. **Ưu tiên hành vi hơn sự yêu thích ý tưởng:** đánh giá thành công qua việc người dùng tự bắt đầu khám phá, di chuyển và mở khóa, không chỉ qua câu trả lời tích cực trong khảo sát.
+2. **Tối ưu cho chuyến đi thực tế:** thử nghiệm trong các khu vực người dùng vốn đã đến, để xác định Nép có thể bổ sung vào hành trình hiện hữu hay cần tạo ra một chuyến đi riêng.
+3. **Không đánh đồng nội dung với giá trị:** số lượng Gems không đủ nếu nội dung không đáng công hoặc khiến người dùng mất niềm tin.
+4. **Đưa an toàn và quyền riêng tư vào trải nghiệm cốt lõi:** thông tin vị trí, điều kiện tiếp cận và quyền kiểm soát chia sẻ vị trí cần rõ ràng.
+5. **Khởi động trong phạm vi địa lý hẹp:** thử nghiệm tại một khu vực có mật độ người trẻ và điểm đến công khai phù hợp; đội ngũ có thể bổ sung Gems ban đầu để kiểm tra trải nghiệm, nhưng cần phân biệt nội dung do nhóm tạo với đóng góp tự nhiên của người dùng.
+
+### 6.4. Ranh giới định hướng ở giai đoạn hiện tại
+
+Nép chưa nên được xem là một nền tảng review thay thế bản đồ, một mạng xã hội tổng quát hay một sản phẩm đã chứng minh được khả năng tạo thói quen hằng ngày. Trọng tâm hiện tại là kiểm tra xem cơ chế lời nhắn gắn tọa độ có tạo ra trải nghiệm khám phá đáng giá trong một bối cảnh đô thị cụ thể hay không.
+
+Các câu hỏi về khả năng duy trì mật độ Gems, chất lượng nội dung, hiệu quả Good/Trap, mức độ quay lại và tính khả thi kinh doanh cần được xử lý trong các phần tương ứng của tài liệu dự án. Chúng không được xem là đã giải quyết chỉ vì cơ chế sản phẩm đã được mô tả.
+
+## 7. Summary
+
+Nép nhắm đến người trẻ 18–30 tuổi sống, học hoặc làm việc tại TP.HCM và khu vực lân cận, có smartphone và internet khi ra ngoài. Vấn đề được đặt ra không phải là thiếu thông tin địa điểm nói chung, mà là khả năng thiếu một động lực đủ hấp dẫn để người dùng rời khỏi lựa chọn quen thuộc và khám phá một địa điểm chưa biết.
+
+Nép đề xuất dùng lời nhắn ẩn danh gắn với tọa độ để tạo mục tiêu khám phá tại không gian thực tế. Tuy nhiên, dữ liệu khảo sát hiện tại chủ yếu phản ánh sinh viên 18–22 tuổi và ý định tự khai. Bằng chứng quan trọng tiếp theo cần xác định liệu người dùng trong phạm vi mục tiêu có thực sự di chuyển để mở khóa, có đánh giá nội dung là đáng công và có muốn tiếp tục khám phá hay không.
+
+## 8. Document status
+
+| Thuộc tính | Giá trị |
 |---|---|
-| Thời điểm | Thời gian rảnh, đặc biệt là cuối tuần, khi người dùng muốn ra ngoài hoặc tìm hoạt động giải trí. |
-| Không gian | Khu vực đô thị có hoạt động đi bộ và sinh hoạt của người trẻ; ví dụ khu vực quanh trường đại học, cụm quán cà phê hoặc tuyến phố. |
-| Hành vi hiện tại | Chọn địa điểm quen thuộc hoặc tìm gợi ý qua mạng xã hội và bản đồ. |
-| Trở ngại giả định | Thiếu gợi ý khơi gợi tò mò, khó đánh giá review và chưa có động lực rõ ràng để đến nơi chưa biết. |
-| Hệ quả giả định | Người dùng tiếp tục lặp lại hành trình cũ và bỏ lỡ cơ hội trải nghiệm khu vực mới. |
-| Cơ hội cho Nép | Dùng lời nhắn gắn với tọa độ để tạo mục tiêu khám phá và khuyến khích di chuyển đến vị trí cụ thể. |
-
-### Tình huống cần nghiên cứu
-
-Không chỉ hỏi người dùng có muốn khám phá thành phố hay không. Cần tìm hiểu những tình huống gần đây, chẳng hạn:
-
-- Lần gần nhất họ muốn đi chơi nhưng không biết nên đi đâu.
-- Cách họ lựa chọn điểm đến và nguồn thông tin họ tin tưởng.
-- Điều gì khiến họ thử một địa điểm mới hoặc quay lại nơi cũ.
-- Họ sẵn sàng đi bộ bao xa cho một trải nghiệm chưa biết trước.
-
-## 5. Problem Statement
-
-> Sinh viên và người trẻ sống, học tập tại các khu vực đô thị, khi muốn tìm hoạt động để khám phá trong thời gian rảnh, có thể tiếp tục lựa chọn những quán cà phê và tuyến đường quen thuộc vì các kênh tìm kiếm hiện tại chưa tạo đủ động lực để họ chủ động đến những địa điểm chưa biết, trong khi các gợi ý trên mạng xã hội có thể khó kiểm chứng.
->
-> Họ cần một cách khám phá mang tính tương tác, khơi gợi sự tò mò và gắn với không gian thực tế, giúp họ có lý do cụ thể để bước ra khỏi những hành trình quen thuộc.
-
-Problem statement xác định:
-
-- **Người dùng:** Sinh viên và người trẻ tại khu vực đô thị.
-- **Bối cảnh:** Tìm hoạt động trong thời gian rảnh và lựa chọn nơi để khám phá.
-- **Nhu cầu chưa được đáp ứng:** Một động lực khám phá đủ hấp dẫn, có tính tương tác và gắn với địa điểm thực tế.
-
-Các nhận định về hành vi và nhu cầu vẫn là giả thuyết cần kiểm chứng.
-
-## 6. Proposed Value
-
-Nép đề xuất chuyển hoạt động khám phá thành hành trình tìm kiếm những bí mật được cộng đồng để lại trong không gian đô thị.
-
-### 6.1. Khơi gợi sự tò mò
-
-Các điểm đánh dấu trên bản đồ đại diện cho những lời nhắn đang chờ được khám phá, tạo câu hỏi “Có gì ở đó?” thay vì chỉ hiển thị thông tin địa điểm.
-
-### 6.2. Biến khám phá thành hành động thực tế
-
-Người dùng phải đến gần tọa độ GPS trong bán kính khoảng **15–20 m** mới có thể mở khóa lời nhắn. Việc di chuyển là một phần của trải nghiệm, không chỉ là phương tiện để đến đích.
-
-### 6.3. Tạo tương tác cộng đồng
-
-Người dùng có thể tìm lời nhắn và để lại lời nhắn mới. Cơ chế đánh giá **Good** hoặc **Trap** cho phép cộng đồng tham gia sàng lọc nội dung.
-
-### 6.4. Tạo trải nghiệm có tính thời điểm
-
-Lời nhắn tồn tại trong **24 giờ**, tạo yếu tố tạm thời và có thể khuyến khích người dùng khám phá khi nội dung còn tồn tại.
-
-### 6.5. Giảm nhiễu trong trải nghiệm bản đồ
-
-Định hướng giao diện Dark Mode tối giản, không quảng cáo theo tài liệu sản phẩm, tập trung vào các điểm khám phá.
-
-### Giả thuyết giá trị cốt lõi
-
-Nép có thể tạo ra giá trị nếu lời nhắn gắn với tọa độ đủ thú vị để người dùng sẵn sàng di chuyển đến một vị trí cụ thể, và trải nghiệm đó khiến họ khám phá nhiều hơn so với thói quen thông thường.
-
-Cần xác thực hành vi thực tế — không chỉ mức độ yêu thích ý tưởng — bao gồm việc di chuyển, mở khóa lời nhắn và quay lại sử dụng.
-
-## 7. Uncertainties & Assumptions
-
-| ID | Giả thuyết | Câu hỏi cần xác thực | Bằng chứng cần thu thập |
-|---|---|---|---|
-| H1 | Người dùng thực sự gặp vấn đề khám phá lặp lại. | Họ có thấy chán với địa điểm quen thuộc? Vì sao họ vẫn quay lại? | Phỏng vấn về hành vi gần đây, tần suất đi chơi và cách chọn điểm đến. |
-| H2 | Sự tò mò đủ để thúc đẩy di chuyển. | Người dùng có sẵn sàng đi bộ hoặc đổi hướng để tìm lời nhắn không? | Quan sát thử nghiệm thực tế; tỷ lệ bắt đầu và hoàn thành hành trình. |
-| H3 | Lời nhắn mang lại giá trị thực chất. | Nội dung có thú vị, đáng nhớ hoặc hữu ích không? | Phản hồi sau khi mở khóa, tỷ lệ đánh giá và chất lượng nội dung. |
-| H4 | Có thể khởi động trải nghiệm với mật độ Gems phù hợp. | Nếu khu vực ít lời nhắn, người dùng có tiếp tục không? | Thử nghiệm với mật độ Gems khác nhau và theo dõi tỷ lệ khám phá thành công. |
-| H5 | Người dùng muốn đóng góp cho cộng đồng. | Họ có sẵn sàng tạo lời nhắn sau khi khám phá không? | Tỷ lệ tạo lời nhắn, chất lượng nội dung và hành vi đóng góp lặp lại. |
-| H6 | Cơ chế ẩn danh và thời hạn 24 giờ phù hợp. | Người dùng có tin tưởng, cảm thấy an toàn và chấp nhận nội dung biến mất không? | Phỏng vấn và phản hồi về quyền riêng tư, nội dung và báo cáo. |
-| H7 | Cơ chế Good/Trap lọc nội dung hiệu quả. | Người dùng có hiểu và sử dụng đánh giá nhất quán không? | Hành vi đánh giá, tỷ lệ nội dung bị báo cáo và mức độ đồng thuận. |
-
-### Rủi ro đã được nhận diện trong tài liệu sản phẩm
-
-1. Người dùng có thể không sẵn sàng bỏ công sức để tìm một lời nhắn bí ẩn.
-2. Giai đoạn đầu có thể thiếu Gems để giữ chân người dùng mới.
-
-Tài liệu sản phẩm đề xuất bắt đầu tại các khu vực có mật độ sinh viên/người trẻ cao và đội ngũ tự thiết lập Gems trong giai đoạn đầu. Đây là phương án khởi động được đề xuất, chưa phải giải pháp đã được kiểm chứng.
-
-## 8. Validation Plan
-
-### Mục tiêu
-
-Kiểm chứng ba câu hỏi rủi ro cao nhất của Nép:
-
-1. Người trẻ trong phạm vi mục tiêu có vấn đề hoặc nhu cầu khám phá địa điểm mà cách hiện tại chưa giải quyết tốt không?
-2. Lời nhắn gắn với tọa độ có đủ hấp dẫn để khiến họ thực sự di chuyển và mở khóa không?
-3. Nép có thể cung cấp đủ nội dung hữu ích, an toàn và đáng tin để người dùng muốn tiếp tục khám phá hoặc đóng góp không?
-
-Khảo sát hiện tại chủ yếu đo nhận thức và ý định tự khai. Vì vậy, kế hoạch tiếp theo cần ưu tiên bằng chứng từ hành vi gần đây và thử nghiệm thực tế.
-
-### Giai đoạn 1 — Phỏng vấn về hành vi khám phá gần đây
-
-**Mẫu đề xuất:** 12–15 người, thuộc phạm vi 18–30 tuổi, sống/học/làm tại TP.HCM và khu vực lân cận. Tuyển có chủ đích để có cả sinh viên và người đã đi làm, cả người thường tìm địa điểm mới lẫn người ít chủ động khám phá. Đây là mẫu định tính để phát hiện mẫu hành vi, không đại diện thống kê.
-
-**Cách thực hiện:** Phỏng vấn 20–30 phút. Yêu cầu người tham gia kể về một tình huống cụ thể gần đây, thay vì chỉ hỏi họ có thích ý tưởng Nép hay không.
-
-**Câu hỏi gợi ý:**
-- Lần gần nhất bạn muốn đi đâu đó mới là khi nào? Bạn đã tìm và chọn địa điểm như thế nào?
-- Lần gần nhất bạn đổi hướng hoặc đi xa hơn dự định vì tò mò là khi nào? Điều gì khiến bạn quyết định đi?
-- Bạn thường dựa vào nguồn nào để đánh giá địa điểm có đáng đến không? Điều gì khiến bạn nghi ngờ một gợi ý?
-- Bạn sẽ cân nhắc đi bộ bao xa trong một chuyến đi vốn đã có? Điều gì có thể khiến bạn không đi?
-- Bạn có từng đến nơi được giới thiệu nhưng thất vọng không? Điều gì đã xảy ra?
-- Khi chia sẻ vị trí cho một ứng dụng, điều gì khiến bạn thấy không thoải mái?
-
-**Cần ghi nhận:** Tình huống thực tế, cách giải quyết hiện tại, động lực khám phá, khoảng cách và thời gian chấp nhận được, rào cản an toàn/riêng tư. Không diễn giải câu trả lời giả định như bằng chứng hành vi.
-
-**Đầu ra:** Tổng hợp các mẫu hành vi và nhu cầu lặp lại; cập nhật Problem Statement và xác định nhóm phù hợp nhất để đưa vào thử nghiệm thực địa.
-
-### Giai đoạn 2 — Thử nghiệm khả năng khám phá bằng prototype hoặc MVP
-
-**Địa điểm:** Chọn một khu vực nhỏ, dễ đi bộ và an toàn, có mật độ người trẻ phù hợp, chẳng hạn khu vực quanh trường đại học hoặc cụm quán ăn/cà phê. Chỉ triển khai tại các điểm công khai, có thể tiếp cận hợp pháp và không yêu cầu người tham gia đi vào khu vực riêng tư hoặc nguy hiểm.
-
-**Mẫu đề xuất:** 15–20 người từ giai đoạn phỏng vấn hoặc nhóm tuyển mới. Cố gắng có cả sinh viên và người đã đi làm để kiểm tra liệu hành vi có khác nhau theo bối cảnh.
-
-**Thiết lập thử nghiệm:** Đội ngũ chuẩn bị trước một số Gems để tránh trải nghiệm rỗng ở giai đoạn đầu. Nội dung cần đủ cụ thể để người tham gia hiểu điểm đến có gì, nhưng không tiết lộ hoàn toàn nội dung trước khi mở khóa. Ghi lại số điểm có sẵn, khoảng cách giữa các điểm và loại nội dung.
-
-**Quy trình:**
-1. Cho người tham gia xem bản đồ và giải thích cơ chế mở khóa, nhưng không thúc ép họ phải hoàn thành.
-2. Đề nghị họ sử dụng Nép trong một chuyến đi ngắn, hoặc khi đang ở khu vực thử nghiệm.
-3. Ghi nhận họ có bắt đầu tìm điểm, có di chuyển đến đó, có mở khóa thành công và phản ứng thế nào với nội dung.
-4. Sau trải nghiệm, hỏi nội dung nào khiến họ thấy chuyến đi đáng công, điểm nào khiến họ dừng lại và điều gì làm họ không muốn tiếp tục.
-
-**Chỉ số cần đo:**
-- Tỷ lệ bắt đầu khám phá trong số người đã được giới thiệu trải nghiệm.
-- Tỷ lệ đến gần điểm và mở khóa thành công trong số người bắt đầu.
-- Khoảng cách thực tế đã di chuyển và thời gian hoàn thành.
-- Số điểm được khám phá trên mỗi người tham gia.
-- Đánh giá sau khi mở khóa: hữu ích/thú vị/không đáng công; lý do cụ thể.
-- Lý do bỏ cuộc, bao gồm khoảng cách, nội dung chưa rõ giá trị, an toàn, GPS hoặc vấn đề sử dụng.
-
-**Lưu ý phân tích:** Tách người đã tự nguyện bắt đầu khỏi người được hướng dẫn trực tiếp; sự hỗ trợ của nhóm nghiên cứu có thể làm tỷ lệ hoàn thành cao hơn hành vi sử dụng tự nhiên.
-
-### Giai đoạn 3 — Kiểm chứng loại nội dung và động lực đóng góp
-
-Sau khi người tham gia mở khóa ít nhất một vài điểm, kiểm tra riêng hai giá trị giả định: **khám phá địa điểm** và **đọc lời nhắn ẩn danh**. Có thể chuẩn bị các Gems theo hai dạng nội dung tương đương về độ dài và mức độ hấp dẫn, rồi ghi nhận lựa chọn và hành vi thực tế. Tránh kết luận từ lượt thích hoặc câu trả lời “tôi thích loại này hơn” nếu chưa có hành động tương ứng.
-
-**Câu hỏi cần trả lời:**
-- Người dùng đi đến điểm vì muốn biết lời nhắn, vì gợi ý địa điểm, hay vì yếu tố trò chơi/săn tìm?
-- Sau khi mở khóa, nội dung có đáp ứng kỳ vọng không?
-- Người dùng có tự nguyện để lại lời nhắn không? Nếu không, lý do là gì?
-- Người dùng hiểu và sử dụng đánh giá Good/Trap như thế nào?
-- Nội dung nào khiến người dùng lo ngại về độ tin cậy, quấy rối, quyền riêng tư hoặc an toàn?
-
-**Chỉ số:** Tỷ lệ đóng góp sau khi khám phá; tỷ lệ lời nhắn được đánh giá; tỷ lệ nội dung bị báo cáo; lý do không đóng góp; mức độ nhất quán khi người dùng giải thích thế nào là Good hoặc Trap.
-
-### Giai đoạn 4 — Kiểm chứng mật độ Gems và khả năng quay lại
-
-Sau khi xác định được mức trải nghiệm cơ bản, theo dõi người tham gia trong 7 ngày. Ghi nhận việc họ có tự mở lại Nép, tìm thêm điểm, đóng góp lời nhắn hoặc rủ người khác tham gia hay không.
-
-Nếu nguồn lực cho phép, so sánh hai khu vực hoặc hai phiên thử nghiệm có mật độ Gems khác nhau. Cố gắng giữ các yếu tố khác tương đối giống nhau; nếu không thể kiểm soát được sự khác biệt giữa khu vực, xem kết quả là tín hiệu định hướng chứ không phải bằng chứng nhân quả.
-
-**Chỉ số:**
-- Tỷ lệ quay lại trong 7 ngày trên số người đã trải nghiệm lần đầu.
-- Số phiên khám phá tự phát sau lần đầu.
-- Số Gems được mở khóa và số lời nhắn do người dùng tạo.
-- Tỷ lệ người dùng gặp khu vực không có nội dung phù hợp hoặc không tìm được điểm.
-- Phản hồi về việc lời nhắn hết hạn sau 24 giờ; không mặc định tính khan hiếm sẽ làm tăng tần suất sử dụng.
-
-### Tiêu chí đánh giá và quyết định
-
-Chưa đặt ngưỡng thành công cố định trước khi có baseline từ thử nghiệm. Sau vòng đầu tiên, nhóm nên xác định trước các ngưỡng tiếp tục/dừng cho vòng kế tiếp dựa trên mức độ sẵn lòng di chuyển, tỷ lệ mở khóa, giá trị nội dung và tín hiệu quay lại.
-
-- **Tiếp tục phát triển cơ chế hiện tại** nếu người tham gia tự nguyện di chuyển, nội dung đáp ứng kỳ vọng và có dấu hiệu khám phá tiếp mà không cần nhắc nhiều.
-- **Điều chỉnh trải nghiệm** nếu người dùng có hứng thú nhưng bỏ cuộc do mật độ Gems thấp, khoảng cách, khó tìm điểm hoặc nội dung chưa đủ giá trị.
-- **Xem xét lại giả thuyết cốt lõi** nếu người dùng thích ý tưởng khi được hỏi nhưng hiếm khi tự nguyện di chuyển, hoặc nếu nội dung không tạo ra giá trị sau khi mở khóa.
-
-### Nguyên tắc triển khai
-
-- Đảm bảo người tham gia biết khi nào ứng dụng sử dụng vị trí; không thu thập hoặc chia sẻ vị trí ngoài phạm vi cần thiết cho thử nghiệm.
-- Chỉ đặt Gems tại địa điểm an toàn, công khai và có thể tiếp cận.
-- Không yêu cầu người tham gia đi một mình hoặc đến điểm vào ban đêm để hoàn thành thử nghiệm.
-- Phân biệt rõ dữ liệu tự khai, hành vi quan sát được và phản hồi sau trải nghiệm trong báo cáo kết quả.
-
-## 9. Định hướng sản phẩm
-
-Nép tập trung trước tiên vào khả năng biến sự tò mò thành hành vi khám phá đô thị thực tế.
-
-Nép không nên chỉ được định nghĩa là ứng dụng bản đồ, nền tảng review hay mạng xã hội ẩn danh. Khác biệt được đề xuất nằm ở mối liên hệ giữa lời nhắn, tọa độ địa lý và hành động di chuyển của người dùng.
-
-Ba câu hỏi cần được ưu tiên xác thực trước khi mở rộng phạm vi sản phẩm:
-
-1. Người dùng mục tiêu có thực sự cần một cách khám phá khác với thói quen hiện tại không?
-2. Lời nhắn gắn với tọa độ có đủ hấp dẫn để khiến họ di chuyển trong thế giới thực không?
-3. Nép có thể duy trì đủ nội dung thú vị và chất lượng để người dùng tiếp tục quay lại không?
-
-Nếu các giả thuyết này được xác thực, Nép có cơ sở để phát triển trải nghiệm khám phá đô thị dựa trên cộng đồng. Nếu không, cần xem xét lại động lực cốt lõi, cơ chế khám phá hoặc phân khúc người dùng trước khi mở rộng sản phẩm.
+| Tài liệu | Problem, Target Users & Project Direction |
+| Sản phẩm | Nép |
+| Trạng thái | Draft — định hướng và vấn đề cần tiếp tục xác thực |
+| Phạm vi | Problem definition, target users, usage context, current behavior and product direction |
+| Phần liên quan | Critical Assumptions & Evidence Plan; User / Market Research & Evidence Quality; Existing Solutions & Alternatives; Evidence Evaluation & Product Decisions |
+| Điều kiện cập nhật | Sau khi hoàn thành phỏng vấn hành vi và thử nghiệm thực địa đầu tiên |
