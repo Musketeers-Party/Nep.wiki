@@ -159,7 +159,6 @@ Snap Map và các tính năng gắn thẻ địa điểm trên mạng xã hội 
 - Bản đồ giúp người dùng liên hệ nội dung số với không gian thực tế.
 
 **Hạn chế**
-- Nội dung có thể được xem từ xa mà không yêu cầu người dùng đến địa điểm.
 - Nội dung thường phản ánh trải nghiệm cá nhân hơn là cung cấp những câu chuyện hoặc thông tin có chiều sâu về địa điểm.
 - Khả năng khám phá phụ thuộc vào lượng nội dung được chia sẻ tại từng khu vực.
 - Nội dung có thời hạn hiển thị không đồng nghĩa với việc người dùng phải hành động trong khoảng thời gian đó.
