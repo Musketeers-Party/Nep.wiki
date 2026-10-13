@@ -1,16 +1,6 @@
 Tài liệu này phân tích năm sản phẩm và cơ chế tương tác có liên quan đến không gian vấn đề của Nép, bao gồm định vị địa lý, khám phá đô thị và giao tiếp bất đồng bộ.
 Mục tiêu của phân tích là xác định những điểm mạnh có thể kế thừa, những hạn chế cần khắc phục và các cơ hội khác biệt hóa Nép so với những giải pháp hiện có.
 
-## Mục lục
-1. Pokémon GO
-2. Hệ thống tin nhắn trong game Souls-like
-3. Geocaching
-4. Google Maps và Local Guides
-5. Tính năng bản đồ và gắn thẻ vị trí (Snapchat / Instagram)
-6. Phân tích so sánh
-7. Bài học cốt lõi cho Nép
-8. Tài liệu tham khảo
-
 ## 1. Pokémon GO
 **Website:** [Pokémon GO](https://pokemongolive.com/)
 
@@ -184,6 +174,7 @@ Bảng dưới đây tổng hợp các đặc điểm nổi bật của năm s�
 *Lưu ý: Bảng so sánh phản ánh đặc điểm nổi bật của từng mô hình, không khẳng định rằng các sản phẩm hoàn toàn không có những tính năng khác ngoài bảng.*
 
 **Định vị của Nép**
+
 Nép nằm ở giao điểm của ba yếu tố:
 1. **Location-based discovery:** Nội dung được gắn với các vị trí cụ thể trong thế giới thực.
 2. **Asynchronous social interaction:** Người dùng có thể để lại lời nhắn cho những người sẽ đến sau.
