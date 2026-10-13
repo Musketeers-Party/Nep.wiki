@@ -1,5 +1,3 @@
-# Competitive Analysis — Phân tích các sản phẩm tương đồng
-
 ## Overview
 Tài liệu này phân tích năm sản phẩm và cơ chế tương tác có liên quan đến không gian vấn đề của Nép, bao gồm định vị địa lý, khám phá đô thị và giao tiếp bất đồng bộ.
 Mục tiêu của phân tích là xác định những điểm mạnh có thể kế thừa, những hạn chế cần khắc phục và các cơ hội khác biệt hóa Nép so với những giải pháp hiện có.
