@@ -1,5 +1,3 @@
-# Phân tích các Giải pháp Hiện có & Thay thế (Existing Solutions & Alternatives)
-
 Tài liệu này đánh giá 5 sản phẩm/cơ chế hiện có liên quan đến không gian vấn đề của Nép: định vị địa lý, khám phá đô thị, và tương tác bất đồng bộ.
 
 ## 1. Pokémon GO (Niantic)
