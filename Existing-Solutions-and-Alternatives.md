@@ -23,7 +23,7 @@ Tài liệu này phân tích năm sản phẩm và cơ chế tương tác tiêu 
 | **Nội dung do cộng đồng (UGC)** | Hạn chế | Có | Có | Có | Có | **100% từ cộng đồng** |
 | **Giao tiếp bất đồng bộ** | Không | Cốt lõi | Qua sổ nhật ký | Qua đánh giá | Qua bài đăng/story | **Cốt lõi (Lời nhắn ẩn danh)** |
 | **Động lực chính** | Bắt thú ảo | Tò mò & Hỗ trợ | Tìm vật thể vật lý | Tìm kiếm tiện ích | Kết nối xã hội | **Tò mò & Khám phá địa điểm** |
-| **Phụ thuộc vật thể vật lý** | Không | Không | Có (Hộp cache) | Không | Không | **Không (Hoàn toàn số hóa)** |
+| **Ràng buộc vật lý* | Không | Không | Có (Hộp cache) | Không | Không | **Không (Hoàn toàn số hóa)** |
 | **Nội dung tạm thời (24h)** | Không | Không | Không | Không | Có | **Có (Tự biến mất sau 24h)** |
 
 > **Định vị của Nép:** nằm ở giữa 3 tính năng
