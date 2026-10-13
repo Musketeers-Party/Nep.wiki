@@ -167,7 +167,7 @@ Bảng dưới đây tổng hợp các đặc điểm nổi bật của năm s�
 | **Nội dung do cộng đồng tạo** | Hạn chế theo cơ chế game | Có | Có | Có | Có |
 | **Giao tiếp bất đồng bộ** | Không phải trọng tâm | Có | Có qua nhật ký | Có qua đánh giá | Có qua nội dung chia sẻ |
 | **Khám phá dựa trên tò mò** | Cao | Cao | Cao | Trung bình | Trung bình |
-| **Phụ thuộc vật thể vật lý** | Không | Không | Có | Không | Không |
+| **Ràng buộc vật lý* | Không | Không | Có | Không | Không |
 | **Nội dung gắn với địa điểm thực** | Có, qua gameplay | Không | Có | Có | Có |
 | **Cơ chế nội dung có thời hạn** | Không phải trọng tâm | Không phải trọng tâm | Không phải trọng tâm | Không phải trọng tâm | Có ở một số định dạng |
 
