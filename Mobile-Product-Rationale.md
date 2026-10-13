@@ -1,125 +1,51 @@
-## 1. Purpose and decision question
+## 1. Why mobile?
 
-Phần này đánh giá vì sao Nép nên được thiết kế như một mobile product và trong điều kiện nào **Native App** có thể là lựa chọn phù hợp hơn **mobile web/PWA**. Lập luận không dựa đơn thuần vào việc Nép là ứng dụng hướng đến người tiêu dùng, mà dựa trên đặc điểm của nhiệm vụ: khám phá địa điểm ngoài đời thực, xác định khoảng cách đến một Gem và mở khóa nội dung khi đến gần tọa độ được chỉ định.
+Nép biến việc khám phá thành phố thành một hoạt động gắn với không gian thực: người dùng xem Gems trên bản đồ, di chuyển đến tọa độ được chỉ định và mở khóa lời nhắn khi ở trong khoảng 15–20 m. Vì nhiệm vụ cốt lõi diễn ra khi người dùng đang ở ngoài đường và di chuyển giữa các địa điểm, điện thoại phù hợp hơn desktop web: thiết bị luôn có thể mang theo và kết hợp bản đồ với vị trí hiện tại ngay tại điểm khám phá.
 
-Cần phân biệt ba lớp thông tin:
+Khảo sát hiện có cũng cho thấy hành vi liên quan đến bối cảnh này: 60/70 người trả lời cho biết đã tìm hoặc ghé địa điểm ăn uống/giải trí mới trong tháng gần nhất; 44/70 cho biết sẵn sàng đi bộ từ 300 m trở lên để đến một điểm ẩn. Đây là tín hiệu ban đầu về mức độ phù hợp của trải nghiệm khám phá tại chỗ, không phải bằng chứng rằng họ chắc chắn sẽ sử dụng Nép. Mẫu khảo sát nghiêng về sinh viên và nhóm 18–22 tuổi; phân tích đầy đủ về chất lượng bằng chứng thuộc phần User / Market Research & Evidence Quality.
 
-- **Thông tin sản phẩm đã mô tả:** Gems gắn với tọa độ GPS; người dùng cần đến gần trong khoảng 15–20 m để mở khóa; radar cận cảnh được mô tả ở khoảng 50–100 m; nội dung có vòng đời 24 giờ và được đánh giá Good/Trap.
-- **Dữ kiện khảo sát hiện có:** khảo sát 70 người cho thấy 60/70 từng tìm hoặc ghé địa điểm ăn uống/giải trí mới trong tháng gần nhất; 44/70 cho biết sẵn sàng đi bộ từ 300 m trở lên để đến một điểm ẩn; 52/70 chỉ chấp nhận chia sẻ vị trí khi ứng dụng đang mở.
-- **Giả định thiết kế và giả thuyết cần kiểm chứng:** tần suất sử dụng nhiều lần trong một chuyến đi, nhu cầu tiếp tục tác vụ khi chuyển ứng dụng, giá trị của thông báo đẩy và mức độ khác biệt giữa Native App với PWA.
+## 2. Fit between user task and mobile capabilities
 
-Khảo sát có mẫu nghiêng về sinh viên và nhóm tuổi 18–22; câu trả lời về ý định không chứng minh hành vi thực tế. Vì vậy, các kết quả trên chỉ hỗ trợ việc hình thành giả thuyết, không đủ để kết luận người dùng chắc chắn cần Native App.
-
-## 2. Nature of the user task
-
-Nép đề xuất một quy trình khám phá gắn với địa điểm thực tế:
-
-1. Xem bản đồ và phát hiện Gems.
-2. Chọn một điểm và quyết định có nên tiếp cận.
-3. Di chuyển đến khu vực được chỉ định.
-4. Kiểm tra vị trí và mở khóa nội dung trong khoảng 15–20 m.
-5. Đánh giá nội dung hoặc để lại lời nhắn.
-
-Nhiệm vụ này khác với một ứng dụng chỉ hiển thị thông tin địa điểm. Giá trị của Nép phụ thuộc vào việc kết nối liên tục giữa trạng thái số (vị trí của Gem, trạng thái mở khóa, nội dung và đánh giá) với hành động vật lý (di chuyển đến điểm thực tế).
-
-Vì vậy, nền tảng cần hỗ trợ ba yêu cầu quan trọng: **định vị đủ tin cậy tại hiện trường, tương tác thuận tiện trong các phiên ngắn và khả năng duy trì trạng thái của hành trình khám phá**. Native App có cơ sở để được xem xét ưu tiên nếu thử nghiệm chứng minh rằng những yêu cầu này vượt quá khả năng đáp ứng thực tế của mobile web/PWA.
-
-## 3. Why mobile is necessary for the core experience
-
-### 3.1. Mobility and continuity between digital and physical activity
-
-Điện thoại có thể theo người dùng trong các hoạt động thường ngày như đi học, đi làm, đi bộ hoặc gặp bạn bè. Người dùng có thể phát hiện một Gem, đi đến đó và mở khóa nội dung trên cùng thiết bị. Desktop web không phù hợp bằng cho luồng sử dụng tại hiện trường vì người dùng không thường mang máy tính theo khi đi bộ khám phá.
-
-Đây là lý do mạnh để chọn **mobile-first**, nhưng chưa tự nó chứng minh cần native: mobile web/PWA cũng chạy trên điện thoại và có thể kiểm chứng luồng khám phá cơ bản.
-
-### 3.2. Location is part of the product logic
-
-Định vị không chỉ là một tiện ích bổ sung. Nó quyết định liệu người dùng có thể mở khóa Gem hay không. Khoảng cách mở khóa 15–20 m và radar cận cảnh 50–100 m đặt ra yêu cầu phải xử lý vị trí, sai số và trạng thái định vị một cách minh bạch.
-
-Native App có thể tích hợp trực tiếp hơn với API định vị của hệ điều hành và cho phép kiểm soát chi tiết hơn đối với thời điểm lấy vị trí, quyền truy cập và vòng đời ứng dụng. Tuy nhiên, native không bảo đảm GPS chính xác hơn trong mọi điều kiện: nhà cao tầng, môi trường trong nhà, vật cản và phần cứng thiết bị vẫn có thể gây sai số. Do đó, lợi thế native cần được chứng minh bằng tỷ lệ mở khóa thành công, độ trễ và tỷ lệ lỗi trong thử nghiệm so sánh, không chỉ bằng tuyên bố kỹ thuật.
-
-### 3.3. Repeated, short interactions during one outing
-
-**Giả định thiết kế A1:** trong một chuyến khám phá, người dùng có thể mở Nép nhiều lần để xem Gems, kiểm tra khoảng cách, mở khóa và đánh giá nội dung.
-
-Nếu giả định này đúng, độ thuận tiện khi khởi chạy lại, duy trì trạng thái và chuyển giữa các tác vụ trở nên quan trọng. Native App có thể tạo trải nghiệm tích hợp và nhất quán hơn trên thiết bị, đặc biệt khi người dùng quay lại ứng dụng nhiều lần trong ngày. Tuy nhiên, đây là giả thuyết về hành vi cần được kiểm chứng bằng dữ liệu phiên sử dụng; không thể suy ra chỉ từ mô tả tính năng.
-
-### 3.4. Operating-system integration as a conditional advantage
-
-**Giả định thiết kế A2:** trong các thử nghiệm thực tế, người dùng có thể chuyển sang ứng dụng bản đồ, nhắn tin hoặc màn hình khác rồi quay lại Nép khi đang tìm một Gem.
-
-Nếu việc chuyển ứng dụng làm gián đoạn trạng thái, tăng độ trễ hoặc gây lỗi cho luồng định vị, Native App có thể có lợi thế nhờ khả năng tích hợp sâu hơn với vòng đời ứng dụng và API của hệ điều hành. Mức độ lợi thế thực tế còn phụ thuộc vào hệ điều hành, phiên bản trình duyệt, quyền người dùng và cách triển khai.
-
-Không nên mặc định rằng Nép cần theo dõi vị trí nền. Dữ liệu khảo sát hiện có cho thấy 52/70 người chỉ chấp nhận chia sẻ vị trí khi ứng dụng đang mở. Vì vậy, thiết kế ban đầu nên ưu tiên định vị ở foreground. Chỉ xem xét định vị nền nếu một tác vụ đã được xác định rõ và thử nghiệm chứng minh rằng không thể đáp ứng tốt bằng cách lấy vị trí khi ứng dụng đang hoạt động.
-
-### 3.5. Potential for timely, opt-in re-engagement
-
-**Giả định thiết kế A3:** khi mật độ Gems đủ cao, người dùng có thể có lợi từ thông báo về nội dung mới hoặc hoạt động khám phá gần khu vực họ quan tâm.
-
-Native App hỗ trợ cơ chế thông báo đẩy tích hợp với hệ điều hành, có thể hữu ích cho sản phẩm có nội dung thay đổi theo thời gian. Tuy nhiên, Nép chưa có bằng chứng cho thấy thông báo làm tăng giữ chân người dùng; điểm khảo sát về việc nội dung hết hạn sau 24 giờ khiến người dùng mở ứng dụng thường xuyên chỉ đạt trung bình 2,94/5. Vì vậy, thông báo không nên được dùng làm luận cứ cốt lõi để chọn native. Nếu được thử nghiệm, thông báo phải có sự đồng ý của người dùng, tần suất kiểm soát được và chỉ gửi khi có giá trị rõ ràng.
-
-## 4. Why Native App may be preferable to mobile web/PWA
-
-| Tiêu chí | Mobile web/PWA | Native App | Ý nghĩa đối với Nép |
-|---|---|---|---|
-| Rào cản tiếp cận ban đầu | Có thể mở qua liên kết, thường ít bước hơn trước khi dùng thử. | Cần cài đặt và cấp quyền, tạo thêm bước trước trải nghiệm đầu tiên. | PWA có lợi cho khám phá thử; native cần tạo đủ giá trị để bù rào cản cài đặt. |
-| Định vị khi ứng dụng đang mở | Có thể hỗ trợ định vị qua trình duyệt, tùy quyền và nền tảng. | Tích hợp trực tiếp với API định vị của hệ điều hành. | Cần so sánh tỷ lệ mở khóa, độ trễ và lỗi thực tế; không mặc định native chính xác hơn. |
-| Hành vi khi chuyển ứng dụng hoặc chạy nền | Có thể bị giới hạn bởi trình duyệt, hệ điều hành và vòng đời trang. | Có thêm lựa chọn tích hợp vòng đời ứng dụng và các API nền được hệ điều hành cho phép. | Có thể quan trọng nếu luồng tìm Gem cần tiếp tục khi người dùng chuyển tác vụ; phải kiểm chứng và tôn trọng quyền riêng tư. |
-| Thông báo | Khả năng và hành vi khác nhau theo trình duyệt, thiết bị và nền tảng. | Có cơ chế thông báo đẩy tích hợp hơn với hệ điều hành. | Chỉ là lợi thế nếu thông báo tạo giá trị và người dùng chủ động đồng ý nhận. |
-| Lưu trữ cục bộ và khôi phục trạng thái | Có thể dùng cache và lưu trữ web, nhưng bị giới hạn theo trình duyệt/chính sách hệ thống. | Có thể kiểm soát lưu trữ cục bộ và khôi phục trạng thái sâu hơn theo thiết kế. | Có thể giúp duy trì tiến trình khám phá khi mạng không ổn định; không thay thế được kết nối cần thiết hoặc giải quyết GPS yếu. |
-| Chi phí phát triển và bảo trì | Thường phù hợp để thử nghiệm nhanh trên nhiều thiết bị bằng một triển khai web. | Có thể cần đội ngũ, quy trình phát hành và kiểm thử riêng theo nền tảng. | Native chỉ hợp lý nếu cải thiện các chỉ số trọng yếu đủ để bù chi phí và công sức duy trì. |
-| Khả năng lặp lại hành trình | Có thể đáp ứng các tác vụ cơ bản trên trình duyệt. | Có thể mang lại trải nghiệm nhất quán hơn khi dùng thường xuyên và tích hợp với hệ điều hành. | Cần kiểm tra tần suất sử dụng thật và các điểm ma sát trước khi kết luận. |
-
-**Luận điểm đề xuất:** Nép có cơ sở để chọn mobile-first ngay từ đầu. Native App có thể là lựa chọn ưu tiên nếu sản phẩm được xác định là trải nghiệm khám phá lặp lại tại hiện trường, và nếu thử nghiệm cho thấy PWA gây ra giới hạn đáng kể về độ tin cậy của luồng định vị, duy trì trạng thái hoặc tích hợp hệ điều hành. Nếu PWA đáp ứng tốt các tác vụ cốt lõi, native chưa chắc là phương án hiệu quả hơn ở giai đoạn kiểm chứng ban đầu.
-
-## 5. Assumptions register
-
-| Mã | Giả định | Mức độ hiện tại | Bằng chứng cần thu thập | Hệ quả nếu sai |
-|---|---|---|---|---|
-| A1 | Người dùng mở Nép nhiều lần trong một chuyến đi để tìm và mở khóa nhiều Gems. | Giả thuyết, chưa xác nhận. | Quan sát thử nghiệm thực địa; số Gems được xem/mở khóa mỗi phiên; số lần quay lại. | Lợi ích của trải nghiệm native lặp lại có thể thấp hơn dự kiến. |
-| A2 | Chuyển ứng dụng hoặc khóa màn hình là tình huống phổ biến và có thể làm gián đoạn tác vụ. | Giả thuyết, chưa xác nhận. | Kiểm thử tác vụ có chuyển ứng dụng; ghi nhận mất trạng thái, lỗi và thời gian hoàn thành trên PWA và native. | Không cần ưu tiên các năng lực vòng đời ứng dụng nâng cao. |
-| A3 | Thông báo về Gems mới có thể tạo thêm giá trị sử dụng. | Giả thuyết yếu; khảo sát chưa xác nhận rõ động lực mở ứng dụng thường xuyên. | Thử nghiệm thông báo tự nguyện; tỷ lệ mở, tắt thông báo, phản hồi gây phiền và giữ chân. | Không nên đầu tư vào thông báo như một lý do chọn native. |
-| A4 | Native cải thiện đủ rõ độ tin cậy hoặc độ trễ của luồng mở khóa so với PWA. | Chưa xác nhận; phụ thuộc triển khai và thiết bị. | Thử nghiệm so sánh cùng thiết bị, cùng điểm và cùng điều kiện; đo tỷ lệ mở khóa, độ trễ và lỗi. | PWA có thể là lựa chọn tốt hơn về chi phí và tốc độ thử nghiệm. |
-| A5 | Giá trị của khám phá đủ lớn để người dùng chấp nhận cài app và cấp quyền vị trí. | Chưa xác nhận; khảo sát cho thấy có quan tâm nhưng mẫu bị lệch về người trẻ/sinh viên. | Funnel từ tiếp cận đến cài đặt, cấp quyền, đi đến Gem và mở khóa thành công. | Rào cản cài đặt có thể làm giảm mạnh số người dùng mới; nên ưu tiên web/PWA hoặc mô hình kết hợp. |
-
-## 6. Risks and design implications
-
-| Rủi ro | Tác động tiềm năng | Hướng xử lý |
+| Nhu cầu trong hành trình Nép | Năng lực mobile liên quan | Ý nghĩa đối với sản phẩm |
 |---|---|---|
-| Sai số GPS hoặc định vị không ổn định | Người dùng đã đến điểm nhưng không mở khóa được. | Thử nghiệm ngoài trời và gần công trình; hiển thị trạng thái định vị; cho phép thử lại; xác định rõ cách xử lý sai số. |
-| Quyền riêng tư và từ chối quyền vị trí | Người dùng bỏ cuộc hoặc lo ngại bị theo dõi. | Giải thích mục đích, thời điểm và phạm vi dùng vị trí; ưu tiên foreground; không yêu cầu quyền nền nếu chưa cần. |
-| Pin và dữ liệu di động | Theo dõi liên tục hoặc tải bản đồ thường xuyên có thể tăng mức tiêu thụ. | Lấy vị trí khi cần, hạn chế polling, đo pin/dữ liệu trong thử nghiệm. |
-| Kết nối không ổn định | Bản đồ hoặc nội dung không tải được. | Thiết kế trạng thái lỗi rõ ràng; xem xét cache phù hợp; không hứa hẹn offline đầy đủ khi chưa kiểm thử. |
-| Cài đặt tạo ma sát | Người dùng mới không muốn cài ứng dụng chỉ để thử một Gem. | Đo tỷ lệ bỏ cuộc trước và sau cài đặt; cân nhắc liên kết web giới thiệu hoặc trải nghiệm thử có giới hạn. |
-| An toàn khi khám phá | Người dùng có thể bị dẫn đến vị trí riêng tư, khó tiếp cận hoặc không an toàn. | Chỉ thử nghiệm ở điểm công khai, dễ tiếp cận; cung cấp báo cáo/loại bỏ điểm; tránh khuyến khích thao tác màn hình khi đang đi bộ. |
-| Chi phí native quá cao so với bằng chứng | Nguồn lực bị tiêu hao trước khi xác nhận nhu cầu. | Đặt ngưỡng ra quyết định và tiêu chí so sánh với PWA trước khi đầu tư mở rộng. |
+| Phát hiện Gems và chọn điểm đến khi đang di chuyển | Bản đồ trên thiết bị cá nhân, giao diện cảm ứng | Người dùng có thể xem điểm và chọn nơi cần khám phá ngay tại hiện trường. |
+| Xác định đã đến đủ gần Gem hay chưa | Dịch vụ định vị và quyền truy cập vị trí | Vị trí là một phần của logic mở khóa, không chỉ là tính năng phụ. |
+| Mở khóa lời nhắn tại địa điểm | Kết hợp trạng thái vị trí với thao tác trên giao diện | Nối hành động số với việc di chuyển thực tế; cần xử lý rõ trường hợp vị trí chưa đủ tin cậy. |
+| Xem nhiều Gems và tiếp tục hành trình | Trạng thái ứng dụng và khả năng quay lại phiên sử dụng | Có thể quan trọng nếu người dùng kiểm tra Nép nhiều lần trong một chuyến đi; tần suất này hiện vẫn là giả thuyết. |
 
-## 7. Validation plan and decision criteria
+Do định vị là điều kiện để mở khóa, mobile phù hợp về mặt chức năng. Tuy nhiên, yêu cầu 15–20 m không có nghĩa GPS luôn xác định vị trí chính xác trong phạm vi đó. Nhà cao tầng, vật cản, môi trường trong nhà, thiết bị và hệ điều hành có thể làm sai lệch vị trí. Thiết kế cần thể hiện trạng thái định vị, cho phép thử lại và tránh khiến người dùng hiểu nhầm rằng việc mở khóa thất bại luôn do họ chưa đến đúng điểm.
 
-Để xác định Native App có thực sự tốt hơn mobile web/PWA cho Nép, nên thực hiện thử nghiệm so sánh trên cùng nhóm thiết bị và các địa điểm tương đồng. Cần kiểm soát khác biệt về mạng, quyền vị trí và điều kiện môi trường để tránh quy mọi lỗi cho nền tảng.
+## 3. Why consider a Native App?
 
-Các chỉ số tối thiểu:
+Native App có cơ sở để được cân nhắc vì Nép phụ thuộc vào vị trí thực tế và có thể yêu cầu người dùng tương tác lặp lại trong suốt một chuyến khám phá. So với mobile web/PWA, native cho phép tích hợp trực tiếp hơn với API định vị và vòng đời ứng dụng của hệ điều hành; điều này có thể giúp nhóm kiểm soát cách lấy vị trí, khôi phục trạng thái và xử lý một số tình huống khi người dùng chuyển ứng dụng.
 
-- Tỷ lệ người dùng cấp quyền vị trí.
-- Tỷ lệ hoàn thành luồng từ chọn Gem đến mở khóa.
-- Tỷ lệ mở khóa thất bại khi người dùng đã đến gần điểm.
-- Thời gian từ lúc chọn Gem đến lúc mở khóa.
-- Tỷ lệ bỏ cuộc ở bước truy cập, cài đặt và cấp quyền.
-- Số lần mất trạng thái khi chuyển ứng dụng hoặc khóa màn hình.
-- Mức tiêu thụ pin/dữ liệu trong một phiên khám phá.
-- Mức độ sẵn sàng tiếp tục sử dụng và phản hồi về quyền riêng tư/an toàn.
+Đây là lợi thế về khả năng triển khai, không phải bằng chứng rằng native luôn định vị chính xác hơn hoặc luôn đem lại trải nghiệm tốt hơn. PWA cũng có thể sử dụng định vị khi được cấp quyền và có thể đáp ứng luồng khám phá cơ bản. Vì vậy, lý do chọn native nên dựa trên mức độ quan trọng của tích hợp hệ điều hành đối với tác vụ cốt lõi, không dựa trên tuyên bố chung rằng ứng dụng native tốt hơn web.
 
-Có thể xác định trước một **ngưỡng quyết định nội bộ** để tránh lựa chọn nền tảng theo cảm tính. Ví dụ, nhóm dự án có thể chỉ ưu tiên Native App nếu thử nghiệm cho thấy nó cải thiện đáng kể tỷ lệ hoàn thành hoặc giảm lỗi/độ trễ của tác vụ cốt lõi, trong khi tỷ lệ bỏ cuộc vì cài đặt không vượt quá mức nhóm chấp nhận. Các ngưỡng số cụ thể phải được nhóm đặt trước khi thử nghiệm; không nên gán chúng thành kết quả khảo sát khi chưa có dữ liệu.
+Thông báo đẩy có thể hỗ trợ nhắc người dùng quay lại khi có Gems mới, nhưng hiện chưa có bằng chứng đủ mạnh rằng thông báo là nhu cầu cốt lõi của Nép. Tương tự, chưa có yêu cầu đã được xác nhận cho định vị nền, camera, micro hoặc trải nghiệm offline đầy đủ. Không nên dùng các năng lực này làm lý do chính để tăng phạm vi MVP.
 
-## 8. Recommendation
+## 4. Constraints and trade-offs
 
-Khuyến nghị định hướng là **Native-first có điều kiện**, không phải native bằng mọi giá.
+- **Độ tin cậy của vị trí:** Sai số GPS có thể làm gián đoạn mở khóa. Native không loại bỏ được giới hạn của tín hiệu, thiết bị hoặc môi trường.
+- **Quyền riêng tư:** 52/70 người trả lời chỉ chấp nhận chia sẻ vị trí khi ứng dụng đang mở. Do đó, nên ưu tiên định vị khi ứng dụng đang hoạt động và chỉ yêu cầu quyền bổ sung khi có nhu cầu cụ thể.
+- **Pin, dữ liệu và kết nối:** Lấy vị trí quá thường xuyên hoặc tải bản đồ liên tục có thể tăng mức tiêu thụ tài nguyên. Kết nối yếu có thể ảnh hưởng việc tải Gems và nội dung.
+- **An toàn khi sử dụng ngoài đường:** Không nên khuyến khích người dùng thao tác màn hình khi đang đi bộ; Gems cần được đặt tại nơi công cộng, dễ tiếp cận và phù hợp để dừng lại.
+- **Rào cản cài đặt và chi phí:** Native yêu cầu người dùng cài ứng dụng, đồng thời thường tạo thêm công việc phát triển, kiểm thử và phát hành. PWA giảm ma sát để thử ý tưởng và có thể phù hợp hơn khi cần xác thực nhu cầu sớm.
 
-Lập luận ủng hộ native mạnh nhất khi Nép được xem là một trải nghiệm khám phá tại hiện trường, trong đó định vị, duy trì trạng thái và tương tác lặp lại là các thành phần quan trọng của nhiệm vụ. Native cung cấp nhiều lựa chọn tích hợp hệ điều hành hơn và có thể giúp kiểm soát trải nghiệm tốt hơn khi người dùng chuyển ứng dụng hoặc quay lại trong hành trình. Những lợi ích này có ý nghĩa nếu chúng cải thiện được các chỉ số hoàn thành nhiệm vụ trong thử nghiệm.
+Các điểm trên ảnh hưởng trực tiếp đến trải nghiệm khám phá, nhưng không cần giải quyết tất cả bằng native. Một số vấn đề, như GPS yếu hoặc địa điểm không an toàn, đòi hỏi thiết kế sản phẩm và vận hành chứ không chỉ lựa chọn nền tảng.
 
-Tuy nhiên, bằng chứng hiện tại mới hỗ trợ mạnh cho lựa chọn **mobile-first**, chưa chứng minh đầy đủ rằng native vượt trội PWA. Do đó, quyết định cuối cùng nên dựa trên thử nghiệm so sánh. Nếu nhóm cần chứng minh tính khả thi của ý tưởng với chi phí thấp, PWA vẫn là phương án thử nghiệm hợp lý; nếu yêu cầu về định vị, vòng đời ứng dụng hoặc tích hợp hệ điều hành được xác nhận là giới hạn thực tế, Native App trở thành lựa chọn có cơ sở hơn.
+## 5. Alternatives and recommendation
 
-## 9. Document status
+| Phương án | Điểm phù hợp | Hạn chế trong bối cảnh Nép |
+|---|---|---|
+| Desktop web | Quản lý nội dung, phân tích hoặc chuẩn bị dữ liệu Gems. | Không phù hợp làm giao diện chính cho nhiệm vụ đi bộ đến điểm và mở khóa tại chỗ. |
+| Mobile web/PWA | Mở thử nhanh qua liên kết; phù hợp kiểm chứng bản đồ, định vị foreground và luồng mở khóa cơ bản với chi phí ban đầu thấp hơn. | Có thể bị giới hạn hơn native ở một số tích hợp hệ điều hành; mức ảnh hưởng thực tế với Nép chưa được xác nhận. |
+| Native App | Phù hợp với trải nghiệm khám phá thường xuyên, có thể cần tích hợp hệ điều hành và quản lý trạng thái chặt chẽ hơn. | Có thêm ma sát cài đặt và chi phí phát triển, bảo trì; chưa có dữ liệu chứng minh lợi ích vượt trội so với PWA. |
+
+**Recommendation:** Nép nên được xác định là một **mobile-first product** vì nhiệm vụ cốt lõi kết hợp bản đồ, vị trí và di chuyển thực tế. Native App là lựa chọn có cơ sở nếu nhóm ưu tiên trải nghiệm khám phá lặp lại và cần mức tích hợp hệ điều hành cao hơn. Tuy nhiên, bằng chứng hiện tại chưa đủ để kết luận native vượt trội PWA. Nếu cần xác thực luồng cốt lõi nhanh với chi phí thấp, PWA là phương án thử nghiệm hợp lý; nếu thử nghiệm cho thấy giới hạn của PWA làm giảm đáng kể tỷ lệ mở khóa hoặc khả năng tiếp tục hành trình, việc chọn native sẽ có cơ sở rõ hơn.
+
+Các giả định cần kiểm chứng và tiêu chí quyết định giữa các nền tảng được trình bày trong phần Critical Assumptions & Evidence Plan và Evidence Evaluation & Product Decisions, tránh lặp lại ở đây.
+
+## 6. Document status
 
 | Thuộc tính | Giá trị |
 |---|---|
