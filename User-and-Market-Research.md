@@ -1,7 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Nép - Nghiên cứu người dùng và thị trường</h1>
-<p>Cập nhật ngày 13/10/2026. Trang này là sản phẩm bàn giao của task #11 (Conduct User and Market Research). Kịch bản phỏng vấn nằm ở trang <a href="https://claude.ai/chat/Phong-van-nguoi-dung">Phỏng vấn người dùng</a>.</p>
+<!--StartFragment--><html><head></head><body>
 <h2>Tóm tắt</h2>
 <p>Khảo sát 70 người trẻ cho thấy nhu cầu khám phá địa điểm mới là có thật nhưng ở mức vừa phải, và rào cản lớn nhất của Nép nằm ở an toàn chứ không nằm ở động lực.</p>
 <p>Người tham gia tìm chỗ mới rất thường xuyên: 86% đã làm việc này trong vòng một tháng, chủ yếu qua review trên mạng xã hội (79%) và Google Maps (63%). Khoảng cách giữa review và thực tế khá phổ biến, khi 73% từng gặp chỗ khác review và 23% thất vọng nhiều. Tuy vậy 41% vẫn hài lòng với các công cụ hiện có và chỉ 7% thất vọng, nên nỗi đau này có nhưng chưa gay gắt.</p>
