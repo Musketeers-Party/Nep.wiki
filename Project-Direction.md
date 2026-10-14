@@ -1,6 +1,6 @@
 ## 1. Purpose and scope
 
-Tài liệu này xác định vấn đề sản phẩm Nép hướng đến, nhóm người dùng mục tiêu, bối cảnh sử dụng và định hướng giải pháp ở giai đoạn hiện tại. Những phát biểu về nhu cầu và hành vi được trình bày như giả thuyết sản phẩm, trừ khi có bằng chứng cụ thể hỗ trợ. Các giả thuyết cần kiểm chứng, phương pháp thu thập bằng chứng và tiêu chí ra quyết định sẽ được quản lý chi tiết trong phần Critical Assumptions & Evidence Plan và User / Market Research & Evidence Quality của tài liệu dự án.
+Tài liệu này xác định vấn đề sản phẩm Nép hướng đến, nhóm người dùng mục tiêu, bối cảnh sử dụng và định hướng giải pháp ở giai đoạn hiện tại. Những phát biểu về nhu cầu và hành vi được trình bày như giả thuyết sản phẩm, trừ khi có bằng chứng cụ thể hỗ trợ. Các giả thuyết cần kiểm chứng, phương pháp thu thập bằng chứng và tiêu chí ra quyết định sẽ được quản lý chi tiết trong phần [Giả định Cốt lõi](https://github.com/Musketeers-Party/Nep/wiki/Critical-Assumptions), [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan), [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) của tài liệu dự án.
 
 ## 2. Product overview
 
@@ -83,7 +83,7 @@ Các phương án hiện tại cần được xem là lựa chọn thay thế c�
 
 **Trong tình huống nào các phương án hiện tại chưa đủ, và Nép có cung cấp một lợi ích bổ sung khiến người dùng thay đổi hành vi hay không?**
 
-So sánh chi tiết về chức năng và thị trường thuộc phần Existing Solutions & Alternatives.
+So sánh chi tiết về chức năng và thị trường thuộc phần [Phân tích Giải pháp Hiện có](https://github.com/Musketeers-Party/Nep/wiki/Existing-Solutions-and-Alternatives).
 
 ## 6. Product direction
 
