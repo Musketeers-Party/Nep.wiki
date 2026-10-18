@@ -1,119 +1,163 @@
-> **Cập nhật:** 18/10/2026. 
-> MVP được đúc kết từ bằng chứng tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) và các User Story tại [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories). 
-> *Lưu ý:* Mức Effort trong tài liệu này là _ước lượng_, cần team Frontend xác nhận lại.
+> **Cập nhật:** 18/10/2026  
+> MVP được xây dựng dựa trên kết quả tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) và các User Story trong tài liệu [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories).
+>
+> *Lưu ý: Effort trong tài liệu hiện tại chỉ là ước lượng ban đầu, cần team Frontend xác nhận lại.*
 
-## 1. Mục tiêu Người dùng và Đường đi Giá trị
+## 1. Mục tiêu người dùng và luồng giá trị
 
-**Mục tiêu chính của người dùng:** Khám phá một địa điểm thật trong chuyến di chuyển thường ngày và mở khóa một lời nhắn mang lại giá trị (đáng cất công đi).
+### Mục tiêu chính
+Nép hướng đến việc giúp người dùng khám phá những địa điểm mới ngay trong quá trình di chuyển hằng ngày. Thay vì chỉ xem thông tin trên bản đồ, người dùng cần đến đúng vị trí để mở khóa và đọc lời nhắn do người khác để lại.
 
-**Đường đi giá trị cốt lõi (User Journey):**
-*   **Luồng 1 (Khám phá):** Mở app → Thấy Gem gần mình (kèm lý do đến) → Di chuyển đến tọa độ → Mở khóa → Đọc nội dung → Đánh giá (Good/Trap).
-*   **Luồng 2 (Đóng góp):** Đến một địa điểm → Để lại lời nhắn → Lời nhắn xuất hiện trên bản đồ cho người khác. *(Cần thiết để tạo nguồn cung nội dung).*
+### Luồng sử dụng chính
 
-**Định nghĩa MVP:** Phiên bản sản phẩm nhỏ nhất (Minimum Viable Product) có khả năng trả lời được câu hỏi cốt lõi: *"Người dùng có thực sự chịu cất bước đi để mở khóa không, và lời nhắn có đủ hấp dẫn để bù đắp công sức đó không?"* (A1), đồng thời phải đảm bảo đủ an toàn để đưa nghiệm thu với người dùng thật.
+**Luồng 1: Khám phá**
+Mở ứng dụng → Xem các Gem gần mình → Tham khảo chủ đề và khoảng cách → Di chuyển đến địa điểm → Mở khóa Gem → Đọc lời nhắn → Đánh giá nội dung bằng Good hoặc Trap.
+
+**Luồng 2: Đóng góp**
+Đến một địa điểm → Viết lời nhắn → Đăng lời nhắn tại vị trí hiện tại → Người dùng khác có thể tìm thấy và mở khóa lời nhắn đó.
+
+Luồng đóng góp cũng rất quan trọng vì Nép cần có đủ nội dung để người dùng mới có thể khám phá ngay từ lần đầu sử dụng.
+
+### MVP cần chứng minh điều gì?
+MVP (Minimum Viable Product) là phiên bản đầu tiên của sản phẩm, chỉ bao gồm những tính năng cần thiết để kiểm tra các giả định quan trọng nhất.
+
+Đối với Nép, câu hỏi chính là: **Người dùng có sẵn sàng di chuyển đến một địa điểm để mở khóa lời nhắn không, và nội dung nhận được có đủ thú vị để họ cảm thấy chuyến đi đó xứng đáng không?**
+
+Đây là giả định A1 cần được kiểm chứng thông qua thử nghiệm thực tế. Ngoài ra, MVP cũng cần có những tính năng cơ bản để hạn chế nội dung không phù hợp và đảm bảo an toàn cho người tham gia thử nghiệm.
 
 ---
 
-## 2. Phạm vi MVP
+## 2. Phạm vi tính năng MVP
+
+Các tính năng được chọn dựa trên mức độ cần thiết đối với trải nghiệm chính, kết quả khảo sát và khả năng triển khai trong phạm vi đồ án.
 
 | Mã | Tính năng | User Story | Lý do đưa vào MVP |
 | :--- | :--- | :--- | :--- |
-| **F1** | Bản đồ và hiển thị Gems quanh vị trí | US01 | Tính năng nền tảng. Không có thì người dùng không biết phải đi đâu. |
-| **F2** | Gợi ý chủ đề/lý do đến và khoảng cách | US02 | Giải quyết nỗi sợ "đến nơi không có gì" (49% khảo sát). Giữ được sự bí ẩn nhưng vẫn cung cấp lý do di chuyển. |
-| **F3** | Chỉ định vị khi đang mở app (Foreground) | US03 | 74% người dùng chỉ chấp nhận mức cấp quyền này. Đây cũng là điều kiện kỹ thuật bắt buộc để mở khóa. |
-| **F4** | Mở khóa theo bán kính & Hiển thị trạng thái định vị | US04, US05 | Cốt lõi của sản phẩm. Cần cơ chế "thử lại" và báo sai số để tránh việc người dùng lầm tưởng họ đi sai đường. |
-| **F5** | Đánh giá Good/Trap sau khi đọc | US07 | Cơ chế phản hồi chất lượng. Dữ liệu phỏng vấn cho thấy người dùng cực kỳ quan tâm đến chất lượng nội dung. |
-| **F6** | Nút Báo cáo (Report) nội dung | US08 | Biện pháp an toàn bắt buộc (64% người dùng lo ngại an toàn, phỏng vấn lo sợ tin rác lừa đảo). Tính năng Good/Trap là chưa đủ. |
-| **F7** | Để lại lời nhắn (Text) tại vị trí hiện tại | US06 | 87% sẵn sàng viết. Bắt buộc có để tạo User-Generated Content (UGC), chứng minh được người dùng thực sự có đóng góp. |
-| **F8** | Quản lý điểm công cộng & Seeding nội dung mồi | US09 | Đảm bảo an toàn và tính minh bạch. Khắc phục bài toán "bản đồ trống" (Cold Start) khi mới ra mắt thử nghiệm. |
+| **F1** | Bản đồ và hiển thị Gem xung quanh | US01 | Giúp người dùng biết có những Gem nào gần mình và chọn địa điểm để khám phá. |
+| **F2** | Hiển thị chủ đề, lý do đến và khoảng cách | US02 | Giúp người dùng có lý do để di chuyển thay vì phải đến một nơi mà không biết mình sẽ nhận được gì. Có 49% người được khảo sát lo ngại điều này. |
+| **F3** | Chỉ sử dụng vị trí khi ứng dụng đang mở | US03 | Phù hợp với 74% người dùng chỉ chấp nhận cấp quyền vị trí khi sử dụng ứng dụng. |
+| **F4** | Mở khóa theo bán kính và hiển thị trạng thái GPS | US04, US05 | Đây là cơ chế cốt lõi của Nép. Ứng dụng cần thông báo trạng thái định vị và cho phép thử lại khi GPS chưa đủ chính xác. |
+| **F5** | Đánh giá nội dung bằng Good/Trap | US07 | Giúp thu thập phản hồi để đánh giá chất lượng lời nhắn và phát hiện nội dung không có giá trị. |
+| **F6** | Báo cáo nội dung | US08 | Cho phép người dùng báo cáo nội dung đáng ngờ hoặc không phù hợp. Đây là tính năng cần thiết do 64% người được khảo sát lo ngại về an toàn. |
+| **F7** | Tạo lời nhắn dạng văn bản tại vị trí hiện tại | US06 | Giúp người dùng đóng góp nội dung cho bản đồ. Theo khảo sát, 87% người tham gia sẵn sàng viết lời nhắn. |
+| **F8** | Quản lý địa điểm công cộng và tạo nội dung mẫu (Seeding) | US09 | Giúp kiểm soát vị trí đặt Gem và giải quyết tình trạng bản đồ trống khi ứng dụng mới được thử nghiệm. |
 
-**Ghi chú Giao diện:** Thiết kế **Dark Mode tối giản** được áp dụng làm giao diện mặc định (không có nút chuyển Light/Dark). Đây là quyết định về định hướng phong cách (Style Guide) chứ không tính là một tính năng lập trình.
+### Ghi chú về giao diện
+Nép sẽ sử dụng **Dark Mode làm giao diện mặc định**. Trong phạm vi MVP, nhóm chưa triển khai chức năng chuyển đổi giữa Light Mode và Dark Mode vì đây là lựa chọn về phong cách thiết kế, chưa phải tính năng cần thiết để kiểm chứng giá trị cốt lõi của sản phẩm.
 
 ---
 
-## 3. Các hạng mục bị loại khỏi MVP (Out of Scope)
+## 3. Những tính năng chưa đưa vào MVP
 
-| Hạng mục | Lý do loại trừ |
+Nhóm không triển khai tất cả ý tưởng ngay từ đầu mà ưu tiên những tính năng cần thiết nhất. Các hạng mục dưới đây sẽ được xem xét sau khi có kết quả thử nghiệm MVP.
+
+| Hạng mục | Lý do chưa triển khai |
 | :--- | :--- |
-| **Lời nhắn Hình ảnh** | Có nhu cầu nhưng làm tăng vọt chi phí lưu trữ (Storage) và công sức kiểm duyệt (Moderation). Chỉ làm sau khi luồng Text (F7) đã chạy ổn định. |
-| **Lời nhắn Giọng nói (Voice)** | Chi phí phát triển cao, nặng app. Nhu cầu thấp hơn Text/Ảnh. |
-| **Gửi riêng cho bạn bè (US10)** | Mới chỉ có tín hiệu giả thuyết từ 3 cuộc phỏng vấn. Cần kiểm chứng thêm hành vi trước khi phát triển. |
-| **Tùy chỉnh thời gian tồn tại (US11)** | Chưa kiểm chứng được nhu cầu. Trong MVP, vòng đời (TTL) sẽ do hệ thống thiết lập cứng (ví dụ: 24h hoặc dài hơn) để thử nghiệm. |
-| **Bình luận / Trả lời (Reply)** | Tăng rủi ro nội dung độc hại và làm phình to phạm vi MVP. |
-| **Thông báo đẩy (Push Notification)** | Chưa có bằng chứng đây là nhu cầu thiết yếu để người dùng mở app. |
-| **Định vị ngầm (Background Location)** | Đi ngược lại kết quả khảo sát về quyền riêng tư (chỉ 26% đồng ý) và gây hao pin. |
-| **Gamification (Điểm, Chuỗi, Rank)** | Chưa xác định được loại phần thưởng nào thực sự tạo động lực. Sẽ kiểm chứng động lực qua nội dung Gem trước. |
-| **Tính năng Mạng xã hội (Follow, Add Friend)** | Mở rộng phạm vi không cần thiết và tăng rủi ro về quyền riêng tư cá nhân. |
-| **Offline mode / Smartwatch / Tracking** | Nằm ngoài phạm vi của sản phẩm và không có bằng chứng nhu cầu. |
+| **Lời nhắn hình ảnh** | Cần thêm dung lượng lưu trữ và cơ chế kiểm duyệt. Nhóm sẽ xem xét sau khi tính năng văn bản hoạt động ổn định. |
+| **Lời nhắn giọng nói** | Tốn thêm thời gian phát triển và xử lý dữ liệu. Hiện tại, văn bản phù hợp hơn với phạm vi đồ án. |
+| **Gửi lời nhắn riêng cho bạn bè (US10)** | Mới có tín hiệu từ 3 cuộc phỏng vấn, chưa đủ bằng chứng để ưu tiên triển khai. |
+| **Tùy chỉnh thời gian tồn tại (US11)** | Chưa xác định rõ nhu cầu. Trong MVP, hệ thống sẽ tự thiết lập thời gian tồn tại của Gem, chẳng hạn 24 giờ hoặc lâu hơn. |
+| **Bình luận và trả lời** | Làm tăng độ phức tạp và tạo thêm rủi ro về nội dung không phù hợp. |
+| **Thông báo đẩy (Push Notification)** | Chưa có đủ bằng chứng cho thấy tính năng này cần thiết để người dùng quay lại ứng dụng. |
+| **Định vị nền (Background Location)** | Không phù hợp với kết quả khảo sát về quyền riêng tư, khi chỉ 26% người tham gia đồng ý. Tính năng này cũng có thể làm hao pin. |
+| **Gamification (điểm, chuỗi ngày, xếp hạng)** | Chưa biết cơ chế phần thưởng nào thực sự tạo động lực. Nhóm sẽ kiểm chứng giá trị của nội dung trước. |
+| **Tính năng mạng xã hội (Follow, Add Friend)** | Không cần thiết đối với luồng khám phá chính và làm tăng phạm vi phát triển cũng như rủi ro về quyền riêng tư. |
+| **Offline Mode, Smartwatch và Tracking** | Nằm ngoài phạm vi hiện tại và chưa có bằng chứng đủ mạnh về nhu cầu sử dụng. |
 
 ---
 
 ## 4. Ma trận Impact – Effort
 
-**Định nghĩa tiêu chí:**
-*   **Impact (Tác động):** Mức độ ảnh hưởng đến việc chứng minh giá trị cốt lõi (A1) và đảm bảo an toàn cho người dùng.
-*   **Effort (Nỗ lực):** Chi phí phát triển, kiểm thử và vận hành (phù hợp với nguồn lực của một đồ án môn học).
+Để quyết định thứ tự ưu tiên, nhóm sử dụng hai tiêu chí:
+- **Impact (Tác động):** Mức độ ảnh hưởng của tính năng đến việc kiểm chứng giá trị cốt lõi A1 và đảm bảo an toàn cho người dùng.
+- **Effort (Nỗ lực):** Thời gian và công sức cần thiết để phát triển, kiểm thử và vận hành tính năng trong phạm vi đồ án.
+
+*Effort trong bảng dưới đây là ước lượng ban đầu, chưa phải kết quả phân công hoặc cam kết về thời gian hoàn thành.*
 
 | Tính năng | Impact | Effort | Phân loại | Quyết định |
 | :--- | :--- | :--- | :--- | :--- |
-| **F1** - Bản đồ & hiển thị Gems | Cao | Trung bình | Dự án lớn (Cần thiết) | **MVP** |
-| **F2** - Gợi ý & Khoảng cách | Cao | Thấp | Thắng nhanh (Quick Win) | **MVP** |
-| **F3** - Quyền vị trí Foreground | Cao | Thấp | Thắng nhanh (Quick Win) | **MVP** |
-| **F4** - Mở khóa & Trạng thái | Cao | TB - Cao | Dự án lớn (Cần thiết) | **MVP** |
-| **F5** - Đánh giá Good/Trap | Trung bình | Thấp | Thắng nhanh (Quick Win) | **MVP** |
-| **F6** - Nút Báo cáo (Report) | Cao (An toàn) | Thấp | Thắng nhanh (Quick Win) | **MVP** |
-| **F7** - Tạo lời nhắn Text | Cao | Trung bình | Dự án lớn (Cần thiết) | **MVP** |
-| **F8** - Điểm an toàn & Seeding | Cao | Thấp (Vận hành) | Thắng nhanh (Quick Win) | **MVP** |
-| Haptic (Rung khi mở khóa) | Thấp | Thấp | Việc phụ (Fill in) | *Nếu dư thời gian* |
-| Lời nhắn Hình ảnh | Trung bình | TB - Cao | Cân nhắc sau | *Sau MVP* |
-| Nhắn cho bạn bè riêng | Chưa rõ | Trung bình | Thiếu bằng chứng | *Sau MVP* |
-| Push Notification | Thấp - TB | Trung bình | Việc phụ | *Ngoài MVP* |
-| Gamification (Điểm, Rank) | Chưa rõ | Cao | Nên tránh | *Ngoài MVP* |
-| Lời nhắn Voice | Thấp | Cao | Nên tránh | *Ngoài MVP* |
+| **F1 – Bản đồ và hiển thị Gem** | Cao | Trung bình | Dự án lớn, cần thiết | MVP |
+| **F2 – Gợi ý chủ đề và khoảng cách** | Cao | Thấp | Thắng nhanh (Quick Win) | MVP |
+| **F3 – Quyền vị trí Foreground** | Cao | Thấp | Thắng nhanh (Quick Win) | MVP |
+| **F4 – Mở khóa và trạng thái GPS** | Cao | Trung bình – Cao | Dự án lớn, cần thiết | MVP |
+| **F5 – Đánh giá Good/Trap** | Trung bình | Thấp | Thắng nhanh (Quick Win) | MVP |
+| **F6 – Báo cáo nội dung** | Cao (An toàn) | Thấp | Thắng nhanh (Quick Win) | MVP |
+| **F7 – Tạo lời nhắn văn bản** | Cao | Trung bình | Dự án lớn, cần thiết | MVP |
+| **F8 – Quản lý địa điểm và Seeding** | Cao | Thấp (Vận hành) | Thắng nhanh (Quick Win) | MVP |
+| Haptic khi mở khóa | Thấp | Thấp | Có thể bổ sung | Nếu còn thời gian |
+| Lời nhắn hình ảnh | Trung bình | Trung bình – Cao | Cân nhắc sau | Sau MVP |
+| Nhắn riêng cho bạn bè | Chưa rõ | Trung bình | Thiếu bằng chứng | Sau MVP |
+| Push Notification | Thấp – Trung bình | Trung bình | Chưa ưu tiên | Ngoài MVP |
+| Gamification | Chưa rõ | Cao | Chưa nên triển khai | Ngoài MVP |
+| Lời nhắn giọng nói | Thấp | Cao | Chưa nên triển khai | Ngoài MVP |
 
-**Ghi chú về phân loại:** Các tính năng F1, F4, F7 dù tốn nhiều công sức nhưng bắt buộc phải có mặt trong MVP vì thiếu chúng, chuỗi giá trị cốt lõi sẽ gãy. F6 được đánh giá Impact rất cao dù tốn ít Effort vì nó trực tiếp giải quyết rào cản lớn nhất của người dùng (An toàn - 64%).
+### Lý do lựa chọn
+Mặc dù F1, F4 và F7 cần nhiều công sức hơn, nhóm vẫn giữ chúng trong MVP vì đây là những phần không thể thiếu của trải nghiệm chính. Nếu không có bản đồ, người dùng không biết đi đâu; nếu không có cơ chế mở khóa, sản phẩm mất đi điểm khác biệt; nếu không thể tạo lời nhắn, nhóm khó kiểm chứng khả năng đóng góp nội dung của người dùng.
+
+F6 cũng được ưu tiên vì liên quan trực tiếp đến an toàn. Nút báo cáo có phạm vi triển khai tương đối nhỏ nhưng giúp người dùng chủ động phản hồi khi gặp nội dung có vấn đề.
 
 ---
 
-## 5. Rủi ro và Giả định chưa giải quyết
+## 5. Rủi ro và các giả định cần kiểm chứng
 
-| Rủi ro / Giả định | Yếu tố liên quan | Phương án xử lý |
+| Rủi ro / Giả định | Ảnh hưởng | Phương án xử lý |
 | :--- | :--- | :--- |
-| Người dùng lười, không chịu đi thật. | Chỉ số A1 | Thử nghiệm thực địa. Nếu thất bại, phải xem xét lại F2, F4 và toàn bộ cơ chế mở khóa tại chỗ. |
-| Bản đồ trống không có điểm nào quanh người dùng. | Cold Start | Sử dụng F8: Tự tạo nội dung mồi (Seeding) quanh các khu vực thử nghiệm được quy hoạch sẵn. |
-| Nỗi lo an toàn vượt quá động lực tò mò. | Chỉ số A5 | Vận hành F6, F8: Chỉ đặt Gem ở khu vực công cộng. Đo lường kỹ qua phỏng vấn sau thử nghiệm. |
-| Mở khóa thất bại do GPS kém. | Rủi ro kỹ thuật | F4: Thiết kế UI hiển thị rõ mức độ sai số và cho phép thử lại. Bán kính mở khóa có thể config linh hoạt. |
-| Giới hạn 24h không tạo FOMO. | Chỉ số A8 | Cấu hình TTL ở Backend để test A/B giữa mức 24h và thời gian dài hơn. |
-| Nhầm lẫn giữa nội dung Seed (Admin) và UGC. | Tính minh bạch | Hiển thị rõ Badge/Nhãn mác trên nội dung của Admin. |
-| Dữ liệu bị thiên lệch do tệp sinh viên (18-22 tuổi). | Mở rộng thị trường | Bắt buộc bổ sung tệp người đi làm vào tập thử nghiệm trước khi scale up. |
+| Người dùng không muốn di chuyển để mở khóa Gem. | Không chứng minh được giá trị cốt lõi của Nép. | Tổ chức thử nghiệm thực địa và ghi nhận tỷ lệ người dùng thực sự đến được Gem. Nếu kết quả thấp, xem xét lại cách gợi ý và cơ chế mở khóa. |
+| Bản đồ không có đủ Gem khi mới ra mắt. | Người dùng không có nội dung để khám phá. | Sử dụng F8 để chuẩn bị nội dung mẫu tại một số khu vực công cộng đã được lựa chọn trước. |
+| Người dùng lo ngại về an toàn hơn là tò mò khám phá. | Người dùng có thể không muốn đến địa điểm hoặc sử dụng ứng dụng. | Chỉ đặt Gem tại khu vực công cộng phù hợp, cung cấp chức năng báo cáo và phỏng vấn người dùng sau thử nghiệm. |
+| GPS không đủ chính xác khiến người dùng không mở khóa được. | Trải nghiệm bị gián đoạn dù người dùng đã đến gần địa điểm. | Hiển thị trạng thái và sai số GPS, cho phép thử lại và điều chỉnh bán kính mở khóa phù hợp. |
+| Thời gian tồn tại 24 giờ không tạo được động lực quay lại. | Giả định về tính khẩn cấp của nội dung chưa được chứng minh. | Cho phép cấu hình TTL ở Backend để thử nghiệm các khoảng thời gian khác nhau, ví dụ 24 giờ và một khoảng thời gian dài hơn. |
+| Người dùng nhầm nội dung mẫu với nội dung do người dùng tạo. | Làm giảm tính minh bạch và độ tin cậy. | Hiển thị nhãn rõ ràng cho Gem do Admin tạo. |
+| Kết quả khảo sát chủ yếu đến từ sinh viên 18–22 tuổi. | Chưa phản ánh đầy đủ nhu cầu của các nhóm người dùng khác. | Bổ sung người đi làm vào nhóm thử nghiệm trước khi xem xét mở rộng sản phẩm. |
 
-> **Quyết định Kỹ thuật cần chốt:** Chọn nhà cung cấp Map API, cơ chế định danh thiết bị (ẩn danh không cần login), xử lý bán kính sai số GPS. (Dự án hiện đang thống nhất dùng React Native).
+### Các quyết định kỹ thuật cần thống nhất
+Trước khi triển khai, nhóm cần thống nhất một số vấn đề:
+- Lựa chọn nhà cung cấp bản đồ và Map API phù hợp.
+- Xác định cách định danh thiết bị ẩn danh, không bắt buộc đăng nhập.
+- Xây dựng cơ chế xác định người dùng đã đến đủ gần Gem hay chưa, có tính đến sai số GPS.
+- Thống nhất cách lưu trữ và quản lý thời gian tồn tại của Gem ở Backend.
+
+Hiện tại, nhóm đã thống nhất sử dụng **React Native** cho ứng dụng di động.
 
 ---
 
-## 6. Tiêu chí Thành công của MVP
+## 6. Tiêu chí đánh giá thành công của MVP
 
-| Câu hỏi đánh giá | Chỉ số đo lường (Metrics) | Mục tiêu chứng minh |
+MVP không chỉ cần hoàn thành các tính năng mà còn phải cung cấp dữ liệu để nhóm đánh giá liệu sản phẩm có thực sự đáp ứng nhu cầu hay không.
+
+| Câu hỏi cần trả lời | Chỉ số theo dõi | Giả định / Mục tiêu |
 | :--- | :--- | :--- |
-| **Người dùng có chịu đi không?** | Tỷ lệ di chuyển thành công đến Gem (theo khoảng cách). | **A1** (Động lực) |
-| **Nội dung có đủ hấp dẫn không?** | Tỷ lệ "Good" vs "Trap" / Feedback sau khi đọc. | **A1** (Giá trị nội dung) |
-| **Người dùng có tự đóng góp không?** | Số lượng lời nhắn UGC (không tính nội dung Admin seed). | **N8** (Nhu cầu chia sẻ) |
-| **App có đủ an toàn không?** | Tỷ lệ từ chối quyền vị trí / Số lượt Report / Phản hồi phỏng vấn. | **A5, A6** (An toàn & Quyền riêng tư) |
-| **Người dùng có quay lại không?** | Tỷ lệ mở app lần 2 trong vòng vài ngày. | **Retention** (Giá trị lâu dài) |
+| Người dùng có sẵn sàng di chuyển đến Gem không? | Tỷ lệ người dùng di chuyển đến Gem và mở khóa thành công. | **A1 – Động lực khám phá** |
+| Nội dung có đủ hấp dẫn không? | Tỷ lệ đánh giá Good/Trap và phản hồi sau khi đọc. | **A1 – Giá trị nội dung** |
+| Người dùng có chủ động đóng góp không? | Số lượng lời nhắn do người dùng tạo, không tính nội dung Admin seeding. | **N8 – Nhu cầu chia sẻ** |
+| Người dùng có cảm thấy an toàn khi sử dụng không? | Tỷ lệ từ chối quyền vị trí, số lượt báo cáo và phản hồi phỏng vấn. | **A5, A6 – An toàn và quyền riêng tư** |
+| Người dùng có quay lại ứng dụng không? | Tỷ lệ người dùng mở ứng dụng lần thứ hai trong vài ngày tiếp theo. | **Retention – Khả năng giữ chân người dùng** |
 
-*(Các ngưỡng chỉ tiêu cụ thể sẽ được thiết lập trong [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan)).*
+Các ngưỡng mục tiêu cụ thể sẽ được xác định trong [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan). Nhóm sẽ dựa vào kết quả thực tế để đánh giá các giả định, thay vì chỉ dựa trên số lượng tính năng đã hoàn thành.
 
 ---
 
-## 7. Bảng Truy vết Tổng thể (Từ Bằng chứng đến Task)
+## 7. Bảng truy vết từ bằng chứng đến tính năng
 
-| Bằng chứng cốt lõi | Mã Nhu cầu | Mã Yêu cầu | User Story | Tính năng | Luồng (Journey) |
+Bảng dưới đây tổng hợp mối liên hệ giữa kết quả nghiên cứu, nhu cầu, yêu cầu, User Story và tính năng tương ứng. Việc truy vết giúp nhóm giải thích được vì sao mỗi tính năng được đưa vào MVP.
+
+| Bằng chứng | Mã nhu cầu | Mã yêu cầu | User Story | Tính năng | Luồng sử dụng |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 86% tìm chỗ mới thường xuyên | N7 | R8 | US01 | **F1** | Khám phá (Luồng 1) |
-| 49% sợ đến nơi "không có gì" | N3 | R4 | US02 | **F2** | Khám phá (Luồng 1) |
-| 74% chỉ cấp quyền vị trí khi mở app | N2 | R3 | US03 | **F3** | Cả hai luồng |
-| Giới hạn nền tảng (Sai số GPS) | N9 | R9 | US04, US05 | **F4** | Khám phá (Luồng 1) |
-| 29% dọa xóa app nếu dính Trap rác | N4 | R5 | US07 | **F5** | Khám phá (Luồng 1) |
-| 64% lo sợ an toàn / tin rác | N1, N4 | R2 | US08 | **F6** | Khám phá (Luồng 1) |
-| 87% sẵn sàng để lại lời nhắn | N8 | R10 | US06 | **F7** | Đóng góp (Luồng 2) |
-| Nỗi lo an toàn vật lý | N1 | R1 | US09 | **F8** | Khám phá (Luồng 1) |
+| 86% người tham gia thường xuyên tìm kiếm địa điểm mới | N7 | R8 | US01 | **F1 – Bản đồ và hiển thị Gem** | Khám phá |
+| 49% lo ngại đến nơi nhưng không có gì thú vị | N3 | R4 | US02 | **F2 – Gợi ý chủ đề và khoảng cách** | Khám phá |
+| 74% chỉ chấp nhận cấp quyền vị trí khi mở ứng dụng | N2 | R3 | US03 | **F3 – Quyền vị trí Foreground** | Cả hai luồng |
+| Giới hạn kỹ thuật liên quan đến sai số GPS | N9 | R9 | US04, US05 | **F4 – Mở khóa và trạng thái GPS** | Khám phá |
+| 29% cho biết có thể xóa ứng dụng nếu gặp nội dung rác hoặc gây thất vọng | N4 | R5 | US07 | **F5 – Đánh giá Good/Trap** | Khám phá |
+| 64% lo ngại về an toàn hoặc nội dung rác | N1, N4 | R2 | US08 | **F6 – Báo cáo nội dung** | Khám phá |
+| 87% sẵn sàng để lại lời nhắn | N8 | R10 | US06 | **F7 – Tạo lời nhắn văn bản** | Đóng góp |
+| Người dùng lo ngại về an toàn khi đến địa điểm lạ | N1 | R1 | US09 | **F8 – Quản lý địa điểm và Seeding** | Khám phá |
+
+*Các số liệu trong bảng được lấy từ kết quả nghiên cứu người dùng của nhóm. Khi hoàn thiện báo cáo, nhóm cần đảm bảo các tỷ lệ này thống nhất với tài liệu khảo sát và kế hoạch thu thập bằng chứng.*
+
+---
+
+## Kết luận
+
+Trong giai đoạn MVP, Nép sẽ tập trung vào ba phần chính: **khám phá Gem, mở khóa tại địa điểm thực tế và đóng góp lời nhắn**. Bên cạnh đó, nhóm sẽ triển khai các cơ chế đánh giá, báo cáo và quản lý địa điểm để hỗ trợ an toàn cũng như chất lượng nội dung.
+
+Những tính năng chưa thực sự cần thiết sẽ được để lại cho các giai đoạn sau. Cách tiếp cận này giúp nhóm tập trung nguồn lực vào các giả định quan trọng nhất, thử nghiệm sản phẩm với người dùng thật và sử dụng kết quả thu được để quyết định hướng phát triển tiếp theo.
