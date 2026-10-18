@@ -19,6 +19,8 @@ Khảo sát 70 người trẻ cho thấy nhu cầu khám phá địa điểm m�
 
 ## 2. Phương pháp và người tham gia
 
+*(Chi tiết xem thêm tại [Kế hoạch Thu thập Bằng chứng - Evidence Plan](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan))*
+
 **Khảo sát trực tuyến**
 *   **Thời gian:** 28/09/2026 – 12/10/2026.
 *   **Quy mô:** 70 phản hồi, gồm 33 câu hỏi đánh giá thói quen, mức hứng thú, nỗi lo an toàn và phản ứng với các cơ chế (Trap, 24h).
