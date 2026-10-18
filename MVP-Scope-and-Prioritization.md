@@ -23,7 +23,7 @@ Luồng đóng góp cũng rất quan trọng vì Nép cần có đủ nội dung
 
 ## 2. Phạm vi tính năng MVP
 
-Các tính năng được chọn dựa trên mức độ cần thiết đối với trải nghiệm chính, kết quả khảo sát và khả năng triển khai trong phạm vi đồ án.
+Các tính năng được chọn dựa trên mức độ cần thiết đối với trải nghiệm chính, kết quả khảo sát và khả năng triển khai trong phạm vi dự án bao phủ.
 
 | Mã | Tính năng | User Story | Lý do đưa vào MVP |
 | :--- | :--- | :--- | :--- |
