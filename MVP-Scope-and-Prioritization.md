@@ -14,7 +14,6 @@ Mở ứng dụng → Xem các Gem gần mình → Tham khảo chủ đề và k
 Luồng đóng góp cũng rất quan trọng vì Nép cần có đủ nội dung để người dùng mới có thể khám phá ngay từ lần đầu sử dụng.
 
 ### MVP cần chứng minh điều gì?
-MVP (Minimum Viable Product) là phiên bản đầu tiên của sản phẩm, chỉ bao gồm những tính năng cần thiết để kiểm tra các giả định quan trọng nhất.
 
 Đối với Nép, câu hỏi chính là: **Người dùng có sẵn sàng di chuyển đến một địa điểm để mở khóa lời nhắn không, và nội dung nhận được có đủ thú vị để họ cảm thấy chuyến đi đó xứng đáng không?**
 
