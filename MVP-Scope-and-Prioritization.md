@@ -1,8 +1,3 @@
-> **Cập nhật:** 18/10/2026  
-> MVP được xây dựng dựa trên kết quả tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) và các User Story trong tài liệu [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories).
->
-> *Lưu ý: Effort trong tài liệu hiện tại chỉ là ước lượng ban đầu, cần team Frontend xác nhận lại.*
-
 ## 1. Mục tiêu người dùng và luồng giá trị
 
 ### Mục tiêu chính
@@ -161,3 +156,8 @@ Bảng dưới đây tổng hợp mối liên hệ giữa kết quả nghiên c�
 Trong giai đoạn MVP, Nép sẽ tập trung vào ba phần chính: **khám phá Gem, mở khóa tại địa điểm thực tế và đóng góp lời nhắn**. Bên cạnh đó, nhóm sẽ triển khai các cơ chế đánh giá, báo cáo và quản lý địa điểm để hỗ trợ an toàn cũng như chất lượng nội dung.
 
 Những tính năng chưa thực sự cần thiết sẽ được để lại cho các giai đoạn sau. Cách tiếp cận này giúp nhóm tập trung nguồn lực vào các giả định quan trọng nhất, thử nghiệm sản phẩm với người dùng thật và sử dụng kết quả thu được để quyết định hướng phát triển tiếp theo.
+
+> **Cập nhật:** 18/10/2026  
+> MVP được xây dựng dựa trên kết quả tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) và các User Story trong tài liệu [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories).
+>
+> *Lưu ý: Effort trong tài liệu hiện tại chỉ là ước lượng ban đầu, cần team Frontend xác nhận lại.*
