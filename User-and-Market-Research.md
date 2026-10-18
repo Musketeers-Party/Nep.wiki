@@ -1,32 +1,86 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Cập nhật ngày 14/10/2026. Trang này là sản phẩm bàn giao của task #11 (Conduct User and Market Research).</p>
-<h2>Tóm tắt</h2>
-<p>Khảo sát 70 người trẻ cho thấy nhu cầu khám phá địa điểm mới là có thật nhưng ở mức vừa phải, và rào cản lớn nhất của Nép nằm ở an toàn chứ không nằm ở động lực.</p>
-<p>Người tham gia tìm chỗ mới rất thường xuyên: 86% đã làm việc này trong vòng một tháng, chủ yếu qua review trên mạng xã hội (79%) và Google Maps (63%). Khoảng cách giữa review và thực tế khá phổ biến, khi 73% từng gặp chỗ khác review và 23% thất vọng nhiều. Tuy vậy 41% vẫn hài lòng với các công cụ hiện có và chỉ 7% thất vọng, nên nỗi đau này có nhưng chưa gay gắt.</p>
-<p>Với ý tưởng của Nép, 49% hứng thú đi bộ đến một vị trí thật để khám phá địa điểm và 40% hứng thú đi để đọc một lời nhắn, phần lớn còn lại ở mức trung lập. Người tham gia khá sẵn lòng để lại lời nhắn: 33% chắc chắn có và 54% tùy nội dung, chỉ 13% từ chối. Hai điểm cần xử lý là cơ chế lời nhắn hết hạn sau 24 giờ không làm tăng động lực mở ứng dụng (24% đồng ý so với 29% không đồng ý), và 64% lo về an toàn cá nhân khi đến nơi lạ, chỉ 3% không ngại điều gì.</p>
-<p>Bài toán ứng dụng còn ít nội dung lúc mới ra mắt chưa có dữ liệu trực tiếp, vì khảo sát không hỏi về nó. Mẫu gồm 70 phản hồi, chủ yếu là sinh viên từ 18 đến 22 tuổi, nên kết quả chỉ phản ánh nhóm này.</p>
-<h2>Phương pháp và người tham gia</h2>
-<p>Nhóm dùng một biểu mẫu khảo sát trực tuyến gồm 33 câu, thu được 70 phản hồi trong thời gian từ 28/09/2026 đến 12/10/2026. Biểu mẫu được gửi qua mạng lưới quen biết của năm thành viên nhóm (mỗi người mang về từ 6 đến 26 phản hồi) và một kênh chia sẻ khác (13 phản hồi). Nội dung gồm thói quen tìm địa điểm mới, mức hứng thú với việc đi bộ đến một vị trí thật, cách chia sẻ vị trí, nỗi lo về an toàn, mức sẵn sàng để lại lời nhắn và phản ứng trước cơ chế Trap (lời nhắn bẫy, trò trêu hoặc không có gì đáng xem). Các câu dùng thang 1 đến 5 (1 là hoàn toàn không đồng ý, 5 là hoàn toàn đồng ý), câu chọn một hoặc nhiều đáp án và vài câu trả lời tự do.</p>
-<p>Ngoài khảo sát, nhóm phỏng vấn trực tiếp 4 người vào ngày 13/10/2026 theo một kịch bản 16 câu, trong đó 3 người được đưa vào phân tích (xem mục Kết quả phỏng vấn).</p>
-<p>Hồ sơ người tham gia khảo sát như sau. Tỷ lệ tính trên 70 phản hồi.</p>
+## 1. Tóm tắt
 
-Đặc điểm | Phân bố
--- | --
-Nghề nghiệp | Sinh viên 84% (59 người); đang đi làm 16% (11 người)
-Độ tuổi | 18 đến 22: 89% (62 người); 23 đến 30: 11% (8 người)
-Nơi sống, học hoặc làm việc | Trung tâm TP.HCM 37%; Làng đại học 33%; Bình Dương cũ 20%; Thủ Đức 7%; Biên Hòa 3%
-Mức đi bộ hoặc chạy bộ ngoài trời | 1 đến 2 lần mỗi tuần 44%; hiếm khi hoặc không bao giờ 39%; 3 đến 4 lần mỗi tuần 10%; gần mỗi ngày 7%
-Kết nối mạng 4G hoặc 5G khi ra ngoài | Hầu như luôn có 76%; thỉnh thoảng có 24%
+Khảo sát 70 người trẻ cho thấy nhu cầu khám phá địa điểm mới là có thật nhưng ở mức vừa phải. Rào cản lớn nhất của Nép nằm ở yếu tố an toàn chứ không phải động lực.
 
+*   **Hành vi tìm kiếm hiện tại:** 
+    *   86% tìm chỗ mới trong vòng 1 tháng qua.
+    *   Kênh chủ yếu: Review trên mạng xã hội (79%) và Google Maps (63%).
+*   **Vấn đề & Nỗi đau (Pain point):**
+    *   73% từng gặp chỗ thực tế khác xa review (23% rất thất vọng).
+    *   *Tuy nhiên*, nỗi đau chưa thực sự gay gắt: 41% vẫn hài lòng với các công cụ hiện có và chỉ 7% thất vọng.
+*   **Phản ứng với ý tưởng Nép:**
+    *   **Khám phá:** 49% hứng thú đi bộ đến một vị trí thật; 40% hứng thú đi để đọc một lời nhắn.
+    *   **Tạo nội dung:** Sẵn sàng để lại lời nhắn (33% chắc chắn có, 54% tùy nội dung, chỉ 13% từ chối).
+*   **Rào cản cần xử lý:**
+    *   *Cơ chế 24 giờ:* Không làm tăng động lực mở app (chỉ 24% đồng ý, trong khi 29% phản đối).
+    *   *An toàn cá nhân:* 64% lo ngại khi đến nơi lạ, chỉ 3% không ngại điều gì.
 
-<p><strong>Diễn giải.</strong> Phỏng vấn cho thấy ba điều. Thứ nhất, nỗi lo khi đọc lời nhắn của người lạ chủ yếu xoay quanh chất lượng nội dung (tin rác, lừa đảo) chứ không phải mối đe dọa cá nhân, và cả ba người đều từng đọc lời nhắn của người lạ với cảm nhận tích cực. Điều này gợi ý mâu thuẫn ở khảo sát (sẵn lòng viết nhưng ngại đọc) có thể được giải quyết bằng cơ chế kiểm soát chất lượng lời nhắn, tuy nhiên cần kiểm chứng trên mẫu lớn hơn. Thứ hai, cơ chế 24 giờ và Trap không bị phản đối mạnh nhưng cũng không tạo thêm động lực, và không ai nói sẽ gỡ ứng dụng, khác với 29% ở khảo sát; mối quan tâm thực sự của họ là chất lượng lời nhắn. Thứ ba, yếu tố xã hội nổi lên rõ: cả ba người đi cùng người quen, cả ba nói lời nhắn từ người quen mới đáng đi đến tận nơi, và hai người nêu bạn bè phải dùng là điều kiện để quay lại. Điều này bổ sung cho bài toán khởi đầu lạnh, vì sức hút xã hội có thể quan trọng hơn số lượng lời nhắn, đồng thời đặt câu hỏi về mô hình lời nhắn ẩn danh của người lạ. Một người còn đề xuất bổ sung lời nhắn ảo khi có quá ít người dùng, một hướng xử lý khởi đầu lạnh bằng nội dung mồi; hướng này cần gắn nhãn rõ vì chính những người được phỏng vấn lo về chất lượng và lừa đảo.</p>
-<p>Phỏng vấn chưa hỏi sâu về loại Trap nào gây vui hay bực, chưa có người trả lời về việc định vị lệch, và nhiều câu trả lời ngắn nên mức đào sâu còn hạn chế.</p>
-<h2>Hạn chế và phần còn thiếu</h2>
-<p>Mẫu 70 người được chọn theo mạng lưới quen biết nên không đại diện cho toàn bộ người trẻ: 84% là sinh viên, 89% từ 18 đến 22 tuổi và đều sống quanh TP.HCM, Bình Dương, Biên Hòa. Nhóm người đi làm chỉ có 11 người nên không so sánh được với sinh viên. Các câu trả lời là tự báo cáo về một ý tưởng chưa có sản phẩm để dùng thử, nên mức sẵn lòng nêu ra có thể cao hơn hành vi thực tế, đáng chú ý là 60% chưa từng cất công đến nơi khó tìm. Một số câu trả lời tự do mang tính đùa và các câu trả lời tự do khác được nhóm lại theo từ khóa, nên chỉ dùng để minh họa xu hướng, không dùng để đếm chính xác. Câu hỏi về lý do gỡ ứng dụng sức khỏe, thể thao chưa được dùng trong phân tích vì chưa rõ liên hệ trực tiếp với Nép; câu trả lời chủ yếu nhắc đến việc ít dùng, quảng cáo và thiếu dung lượng máy.</p>
-<p>Còn bốn phần chưa có bằng chứng. Thứ nhất là mức chịu đựng sai lệch định vị và ngưỡng nội dung tối thiểu để ứng dụng còn đáng dùng. Thứ hai là phỏng vấn sâu hơn: mới có 3 người trong phân tích, thấp hơn mức 5 đến 8 người dự kiến, nên mâu thuẫn giữa việc sẵn lòng viết và ngại đọc lời nhắn người lạ mới được gợi ý giải thích chứ chưa được kiểm chứng. Thứ ba là nhóm người dùng ngoài sinh viên. Thứ tư là phân tích thị trường từ nguồn bên ngoài (Google Maps, review mạng xã hội và các ứng dụng khám phá địa điểm tương tự), vì trang này mới dùng dữ liệu khảo sát của nhóm và chưa trích số liệu thị trường nào từ bên ngoài.</p>
-<h2>Kiến nghị cho quyết định sản phẩm</h2>
-<p>Các kiến nghị dưới đây là diễn giải của người viết dựa trên số liệu ở trên, cần được nhóm thảo luận trước khi chốt. An toàn nên là ưu tiên thiết kế số một, vì 64% người tham gia lo về an toàn cá nhân và chỉ 20% đi khám phá một mình: Nép có thể chỉ giới thiệu những điểm công cộng có thể xác minh, hỗ trợ đi theo nhóm, chỉ lấy vị trí khi đang mở ứng dụng (74% chấp nhận mức này) và có cách báo cáo nội dung đáng ngờ. Giá trị cốt lõi nên đặt ở việc khám phá một địa điểm đáng đến (49% hứng thú) hơn là bản thân lời nhắn (40%), đồng thời mỗi điểm cần một lý do đến rõ ràng như điều thú vị, cảnh đẹp hay phần thưởng, để xử lý nỗi sợ đến nơi không có gì (49%).</p>
-<p>Cơ chế lời nhắn hết hạn sau 24 giờ và Trap nên được thử nghiệm nhỏ trước khi đưa vào bản chính, vì 24 giờ chưa được ủng hộ (24% đồng ý) và 29% sẽ gỡ ứng dụng nếu 1 trong 5 lời nhắn là Trap. Về lời nhắn, có thể ưu tiên chữ và hình ảnh trước, còn giọng nói để sau. Phỏng vấn gợi ý thêm hai hướng: có cơ chế đánh giá để lọc lời nhắn kém chất lượng, và cho phép gửi lời nhắn cho bạn bè hoặc người quen, vì cả ba người được phỏng vấn đều nói lời nhắn từ người quen mới đáng đi đến tận nơi. Vì chưa biết nội dung tối thiểu để ứng dụng đáng dùng, khu vực thử nghiệm đầu tiên nên có nội dung gặp sẵn do nhóm tự chuẩn bị (một người phỏng vấn cũng đề xuất lời nhắn ảo khi ít người dùng, nên gắn nhãn rõ để không mất niềm tin), đặt tại nơi tập trung nhiều người tham gia khảo sát như trung tâm TP.HCM và khu Làng đại học.</p></body></html><!--EndFragment-->
-</body>
-</html>
+---
+
+## 2. Phương pháp và người tham gia
+
+**Khảo sát trực tuyến**
+*   **Thời gian:** 28/09/2026 – 12/10/2026.
+*   **Quy mô:** 70 phản hồi, gồm 33 câu hỏi đánh giá thói quen, mức hứng thú, nỗi lo an toàn và phản ứng với các cơ chế (Trap, 24h).
+*   **Cách thức:** Gửi qua mạng lưới quen biết của 5 thành viên nhóm và 1 kênh chia sẻ khác.
+
+**Phỏng vấn trực tiếp**
+*   **Thời gian:** 13/10/2026 theo kịch bản 16 câu hỏi.
+*   **Quy mô:** Phỏng vấn 4 người (đưa vào phân tích 3 người).
+*   **🔗 Nguồn file ghi âm:** 
+    *   [Phỏng vấn Người dùng 1 (.m4a)](https://github.com/Musketeers-Party/Nep/blob/bc991a7f1b4ddce04c9654e3799266163fce0904/.github/resources/interview/interview_before_project_1.m4a)
+    *   [Phỏng vấn Người dùng 2 (.m4a)](https://github.com/Musketeers-Party/Nep/blob/bc991a7f1b4ddce04c9654e3799266163fce0904/.github/resources/interview/interview_before_project_2.m4a)
+
+**Hồ sơ người tham gia (Dựa trên 70 phản hồi)**
+
+| Đặc điểm | Phân bố |
+| :--- | :--- |
+| **Nghề nghiệp** | Sinh viên 84% (59 người); Đang đi làm 16% (11 người) |
+| **Độ tuổi** | 18 – 22 tuổi: 89% (62 người); 23 – 30 tuổi: 11% (8 người) |
+| **Khu vực hoạt động** | Trung tâm TP.HCM (37%), Làng đại học (33%), Bình Dương cũ (20%), Thủ Đức (7%), Biên Hòa (3%) |
+| **Mức đi bộ/chạy bộ** | 1-2 lần/tuần (44%); Hiếm/Không bao giờ (39%); 3-4 lần/tuần (10%); Gần mỗi ngày (7%) |
+| **Kết nối mạng (4G/5G)** | Hầu như luôn có (76%); Thỉnh thoảng có (24%) |
+
+---
+
+## 3. Diễn giải Phỏng vấn
+
+Dữ liệu phỏng vấn chỉ ra 3 vấn đề trọng tâm:
+
+1.  **Chất lượng nội dung quan trọng hơn rủi ro cá nhân:** Nỗi lo khi đọc lời nhắn của người lạ chủ yếu là tin rác, lừa đảo (chứ không phải đe dọa vật lý). Có thể giải quyết mâu thuẫn "thích viết nhưng ngại đọc" bằng cơ chế kiểm duyệt nội dung tốt.
+2.  **Cơ chế Trap & 24h vô thưởng vô phạt:** Không bị phản đối gắt gao (không ai dọa xóa app như khảo sát), nhưng cũng không tạo thêm động lực.
+3.  **Yếu tố xã hội là then chốt:** Cả 3 người đều đi khám phá cùng người quen. Lời nhắn từ người quen có sức hút lớn hơn hẳn người lạ. "Bạn bè cùng dùng app" là điều kiện để họ quay lại.
+    *   *Đề xuất "Khởi đầu lạnh":* 1 người gợi ý tạo các lời nhắn ảo/nội dung mồi khi app mới ra mắt. Tuy nhiên, cần gắn nhãn rõ ràng để tránh làm mất niềm tin.
+
+---
+
+## 4. Hạn chế và phần còn thiếu
+
+*   **Mẫu khảo sát bị lệch:** 84% là sinh viên (18-22 tuổi) sống quanh TP.HCM và lân cận. Không đủ đại diện cho toàn bộ giới trẻ. Nhóm người đi làm (11 người) quá ít để so sánh.
+*   **Dữ liệu tự báo cáo:** Người dùng có thể trả lời "nhiệt tình" hơn hành vi thực tế đối với một sản phẩm chưa tồn tại (thực tế 60% chưa từng cất công đến nơi khó tìm).
+*   **4 mảng chưa có bằng chứng thực tế:**
+    1. Mức độ chịu đựng khi GPS định vị sai lệch và "ngưỡng nội dung tối thiểu" để app không nhàm chán.
+    2. Thiếu dữ liệu phỏng vấn sâu (mới có 3 mẫu, mục tiêu là 5-8).
+    3. Thiếu dữ liệu về nhóm người dùng không phải sinh viên.
+    4. Thiếu số liệu phân tích thị trường khách quan (từ Google Maps, các app đối thủ).
+
+---
+
+## 5. Kiến nghị cho Quyết định Sản phẩm
+
+Nhóm cần thảo luận để chốt các hướng đi sau:
+
+*   **Ưu tiên số 1 là An toàn (Safety First):**
+    *   Chỉ gợi ý các địa điểm công cộng có thể xác minh.
+    *   Khuyến khích/hỗ trợ đi theo nhóm.
+    *   Chỉ lấy định vị khi đang mở app (74% chấp nhận).
+    *   Tích hợp tính năng báo cáo nội dung đáng ngờ.
+*   **Tái định vị Giá trị cốt lõi:**
+    *   Trọng tâm là **khám phá địa điểm đáng đến** thay vì chỉ đọc lời nhắn. Mỗi địa điểm cần một "lý do" cụ thể (cảnh đẹp, thú vị) để xóa bỏ nỗi sợ "đến nơi không có gì".
+*   **Điều chỉnh Cơ chế & Tính năng:**
+    *   *Trap & 24h:* Chỉ nên thử nghiệm ở quy mô nhỏ trước khi đưa vào bản chính.
+    *   *Định dạng:* Ưu tiên Văn bản (Text) và Hình ảnh trước, Âm thanh (Voice) để sau.
+    *   *Yếu tố xã hội:* Thêm tính năng cho phép gửi lời nhắn trực tiếp cho bạn bè/người quen.
+    *   *Kiểm duyệt:* Cần có cơ chế đánh giá để lọc lời nhắn rác.
+*   **Giải pháp Khởi đầu:**
+    *   Khu vực thử nghiệm đầu tiên (Trung tâm TP.HCM, Làng đại học) phải có nội dung "mồi" do chính team phát triển chuẩn bị trước. Cần gắn nhãn minh bạch các nội dung này để giữ uy tín.
