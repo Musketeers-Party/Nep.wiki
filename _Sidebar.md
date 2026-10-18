@@ -26,9 +26,10 @@
 
 ### 🚀 Thiết kế Sản phẩm & MVP
 - [💼 Business Model Canvas](Business-Canvas)
-- [📝 User Stories](User-Stories)
-- [🔀 Luồng Người dùng Cốt lõi (CUFs)](Critical-User-Flows)
 - [🎯 Phạm vi & Ưu tiên MVP](MVP-Scope-and-Prioritization)
+- [📝 User Stories](User-Stories)
+- [🔀 Luồng Người dùng Cốt lõi)](Critical-User-Flows)
+
 
 ---
 
