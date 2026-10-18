@@ -1,7 +1,3 @@
-# Danh sách User Story & Truy vết Nhu cầu
-
-> **Cập nhật:** 18/10/2026
-> **Luồng truy vết:** Bằng chứng → Nhu cầu → Yêu cầu → User Story → MVP Feature.
 > *Ghi chú: Nhu cầu (N1–N6) và yêu cầu (R1–R7) được kế thừa từ [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision). Phạm vi MVP và mã tính năng (F1–F8) tham chiếu từ [Phạm vi & Ưu tiên MVP](https://github.com/Musketeers-Party/Nep/wiki/MVP-Scope-and-Prioritization).*
 
 ## 1. Nhu cầu và Yêu cầu bổ sung
@@ -60,5 +56,5 @@ Các hạng mục dưới đây được bổ sung vào bảng truy vết nhằm
 ## 4. Kiểm tra Truy vết & Quản trị Rủi ro
 
 * **Tính bao phủ MVP:** 100% User Story nằm trong phạm vi MVP đều được ánh xạ trực tiếp đến ít nhất 1 Nhu cầu và 1 Yêu cầu. Các Story không bắt nguồn từ bằng chứng trực tiếp (US05, US10, US11) được đánh dấu minh bạch là **Giả thuyết**.
-* **Loại trừ rủi ro phạm vi:** Nhu cầu chia sẻ cho bạn bè (N5) và cấu hình thời hạn (N6) mới chỉ có tín hiệu yếu từ 3 cuộc phỏng vấn. Nhóm quyết định **không đưa vào MVP** (US10, US11 bị loại trừ) cho đến khi có thêm bằng chứng xác thực để tránh lãng phí nguồn lực.
+* **Loại trừ rủi ro phạm vi:** Nhu cầu chia sẻ cho bạn bè (N5) và cấu hình thời hạn (N6) mới chỉ có tín hiệu yếu thông qua các cuộc phỏng vấn trực tiếp ([🎧 Phỏng vấn 1](https://github.com/Musketeers-Party/Nep/blob/bc991a7f1b4ddce04c9654e3799266163fce0904/.github/resources/interview/interview_before_project_1.m4a), [🎧 Phỏng vấn 2](https://github.com/Musketeers-Party/Nep/blob/bc991a7f1b4ddce04c9654e3799266163fce0904/.github/resources/interview/interview_before_project_2.m4a)). Nhóm quyết định **không đưa vào MVP** (US10, US11 bị loại trừ) cho đến khi có thêm bằng chứng xác thực để tránh lãng phí nguồn lực.
 * **Kế hoạch điều chỉnh hậu kiểm (Post-test Pivot):** Sau khi có kết quả thực nghiệm chỉ số A1 (Tỷ lệ chuyển đổi di chuyển thực tế), nếu giả định cốt lõi bị bác bỏ, nhóm sẽ ưu tiên đánh giá và đập bỏ/làm lại các Story **US02**, **US04** và **US09** đầu tiên.
