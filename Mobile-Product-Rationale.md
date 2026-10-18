@@ -1,3 +1,7 @@
+# Lý do Phát triển Mobile
+
+> Tài liệu này giải thích tại sao Nép được phát triển dưới dạng ứng dụng di động, phân tích sự phù hợp giữa nền tảng và nhu cầu sử dụng, đánh giá các phương án thay thế và xác định các ràng buộc cần cân nhắc. Các giả định về hành vi người dùng sẽ được kiểm chứng qua [Nghiên cứu Người dùng & Thị trường](https://github.com/Musketeers-Party/Nep/wiki/User-and-Market-Research).
+
 ## 1. Tại sao là Mobile?
 
 Nép biến việc khám phá thành phố thành một hoạt động gắn với không gian thực: người dùng xem Gems trên bản đồ, di chuyển đến tọa độ được chỉ định và mở khóa lời nhắn khi ở trong khoảng 15–20 m. Vì nhiệm vụ cốt lõi diễn ra khi người dùng đang ở ngoài đường và di chuyển giữa các địa điểm, điện thoại phù hợp hơn Desktop Web: thiết bị luôn có thể mang theo và kết hợp bản đồ với vị trí hiện tại ngay tại điểm khám phá.

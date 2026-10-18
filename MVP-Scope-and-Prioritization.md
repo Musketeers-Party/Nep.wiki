@@ -1,3 +1,7 @@
+# Phạm vi & Ưu tiên MVP
+
+> Tài liệu này xác định phạm vi tính năng của MVP, thứ tự ưu tiên theo Impact–Effort, các rủi ro cần kiểm chứng và tiêu chí đánh giá thành công. MVP được thiết kế để kiểm chứng giả định A1 — liệu người dùng có sẵn sàng di chuyển thực tế để mở khóa lời nhắn không — và cung cấp dữ liệu để quyết định hướng phát triển tiếp theo.
+
 ## 1. Mục tiêu người dùng và luồng giá trị
 
 ### Mục tiêu chính

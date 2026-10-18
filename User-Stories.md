@@ -1,4 +1,6 @@
-> *Ghi chú: Nhu cầu (N1–N6) và yêu cầu (R1–R7) được kế thừa từ [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision). Phạm vi MVP và mã tính năng (F1–F8) tham chiếu từ [Phạm vi & Ưu tiên MVP](https://github.com/Musketeers-Party/Nep/wiki/MVP-Scope-and-Prioritization).*
+# User Stories
+
+> Nhu cầu (N1–N6) và yêu cầu (R1–R7) được kế thừa từ [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision). Phạm vi MVP và mã tính năng (F1–F8) tham chiếu từ [Phạm vi & Ưu tiên MVP](https://github.com/Musketeers-Party/Nep/wiki/MVP-Scope-and-Prioritization).
 
 ## 1. Nhu cầu và Yêu cầu bổ sung
 

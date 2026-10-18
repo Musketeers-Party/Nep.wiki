@@ -1,4 +1,6 @@
-> Cập nhật ngày 18/10/2026. Hai luồng dưới đây là các luồng mang giá trị cốt lõi của Nép: (1) tìm và mở khóa lời nhắn, nơi kiểm chứng giả định A1; (2) để lại lời nhắn, nơi nội dung được tạo ra. Các luồng mô tả logic sản phẩm và tương tác, chưa phải thiết kế giao diện chi tiết. Story và tính năng tương ứng ở [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories) và [Phạm vi & Ưu tiên MVP](https://github.com/Musketeers-Party/Nep/wiki/MVP-Scope-and-Prioritization).
+# Luồng Người dùng Cốt lõi
+
+> Cập nhật ngày 18/10/2026. Tài liệu mô tả hai luồng mang giá trị cốt lõi của Nép: (1) tìm và mở khóa lời nhắn, nơi kiểm chứng giả định A1; (2) để lại lời nhắn, nơi nội dung được tạo ra. Các luồng mô tả logic sản phẩm và tương tác, chưa phải thiết kế giao diện chi tiết. Story và tính năng tương ứng ở [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories) và [Phạm vi & Ưu tiên MVP](https://github.com/Musketeers-Party/Nep/wiki/MVP-Scope-and-Prioritization).
 
 ## Luồng 1. Tìm và mở khóa lời nhắn
 

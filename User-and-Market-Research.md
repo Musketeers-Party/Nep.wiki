@@ -1,3 +1,7 @@
+# Nghiên cứu Người dùng & Thị trường
+
+> Tài liệu này trình bày kết quả nghiên cứu người dùng gồm khảo sát 70 người và phỏng vấn trực tiếp, phân tích hành vi tìm kiếm địa điểm, rào cản sử dụng và phản ứng ban đầu với ý tưởng Nép. Kết quả được dùng làm căn cứ để xác định giả định cốt lõi và định hướng tính năng MVP.
+
 ## 1. Tóm tắt
 
 Khảo sát 70 người trẻ cho thấy nhu cầu khám phá địa điểm mới là có thật nhưng ở mức vừa phải. Rào cản lớn nhất của Nép nằm ở yếu tố an toàn chứ không phải động lực.

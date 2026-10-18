@@ -1,4 +1,6 @@
-Tài liệu này phân tích năm sản phẩm và cơ chế tương tác tiêu biểu liên quan đến không gian bài toán của Nép (định vị địa lý, khám phá đô thị và giao tiếp bất đồng bộ), từ đó xác định các điểm kế thừa, hạn chế cần khắc phục và định vị khác biệt của Nép.
+# Phân tích Giải pháp Hiện có
+
+> Tài liệu này phân tích năm sản phẩm và cơ chế tương tác tiêu biểu liên quan đến không gian bài toán của Nép (định vị địa lý, khám phá đô thị và giao tiếp bất đồng bộ), từ đó xác định các điểm kế thừa, hạn chế cần khắc phục và định vị khác biệt của Nép.
 
 ---
 

@@ -1,4 +1,6 @@
-Tài liệu này tổng hợp và đánh giá các giả định (assumptions) có thể ảnh hưởng nghiêm trọng đến tính khả thi của dự án Nép. Mọi nội dung trong danh sách này hiện tại hoàn toàn là **giả định cần được kiểm chứng**, không phải là các phát hiện đã được xác thực. Việc phát triển sản phẩm sẽ phụ thuộc vào kết quả thu thập được từ dữ liệu thực tế để chuyển đổi các giả định này thành quyết định chính thức.
+# Giả định Cốt lõi
+
+> Tài liệu này tổng hợp và đánh giá các giả định (assumptions) có thể ảnh hưởng nghiêm trọng đến tính khả thi của dự án Nép. Mọi nội dung trong danh sách này hiện tại hoàn toàn là **giả định cần được kiểm chứng**, không phải là các phát hiện đã được xác thực. Việc phát triển sản phẩm sẽ phụ thuộc vào kết quả thu thập được từ dữ liệu thực tế để chuyển đổi các giả định này thành quyết định chính thức.
 
 ## 1. Các Giả định Cốt lõi
 
