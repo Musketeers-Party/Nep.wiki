@@ -127,7 +127,7 @@ MVP không chỉ cần hoàn thành các tính năng mà còn phải cung cấp 
 | Người dùng có cảm thấy an toàn khi sử dụng không? | Tỷ lệ từ chối quyền vị trí, số lượt báo cáo và phản hồi phỏng vấn. | **A5, A6 – An toàn và quyền riêng tư** |
 | Người dùng có quay lại ứng dụng không? | Tỷ lệ người dùng mở ứng dụng lần thứ hai trong vài ngày tiếp theo. | **Retention – Khả năng giữ chân người dùng** |
 
-Các ngưỡng mục tiêu cụ thể sẽ được xác định trong [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan). Nhóm sẽ dựa vào kết quả thực tế để đánh giá các giả định, thay vì chỉ dựa trên số lượng tính năng đã hoàn thành.
+Các ngưỡng mục tiêu cụ thể đã được xác định trong [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan). Nhóm sẽ dựa vào kết quả thực tế để đánh giá các giả định, thay vì chỉ dựa trên số lượng tính năng đã hoàn thành.
 
 ---
 
