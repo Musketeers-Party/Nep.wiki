@@ -5,7 +5,7 @@ Khảo sát 70 người trẻ cho thấy nhu cầu khám phá địa điểm m�
 *   **Hành vi tìm kiếm hiện tại:** 
     *   86% tìm chỗ mới trong vòng 1 tháng qua.
     *   Kênh chủ yếu: Review trên mạng xã hội (79%) và Google Maps (63%).
-*   **Vấn đề & Nỗi đau (Pain point):**
+*   **Vấn đề:**
     *   73% từng gặp chỗ thực tế khác xa review (23% rất thất vọng).
     *   *Tuy nhiên*, nỗi đau chưa thực sự gay gắt: 41% vẫn hài lòng với các công cụ hiện có và chỉ 7% thất vọng.
 *   **Phản ứng với ý tưởng Nép:**
