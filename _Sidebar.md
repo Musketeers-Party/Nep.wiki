@@ -11,16 +11,16 @@
 
 ---
 
-### 🔍 Nghiên cứu & Phân tích
-- [👥 Nghiên cứu Người dùng & Thị trường](User-and-Market-Research)
-- [⚖️ Phân tích Giải pháp Hiện có](Existing-Solutions-and-Alternatives)
-
----
-
 ### 🧪 Giả định & Kiểm chứng
 - [⚠️ Giả định Cốt lõi](Critical-Assumptions)
 - [📋 Kế hoạch Thu thập Bằng chứng](Evidence-Plan)
 - [📊 Đánh giá Bằng chứng & Quyết định](Evidence-Evaluation-and-Product-Decision)
+
+---
+
+### 🔍 Nghiên cứu & Phân tích
+- [👥 Nghiên cứu Người dùng & Thị trường](User-and-Market-Research)
+- [⚖️ Phân tích Giải pháp Hiện có](Existing-Solutions-and-Alternatives)
 
 ---
 
