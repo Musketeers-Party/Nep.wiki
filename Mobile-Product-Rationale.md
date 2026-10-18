@@ -31,7 +31,7 @@ Thông báo đẩy (Push Notification) có thể hỗ trợ nhắc người dùn
 
 Các điểm trên ảnh hưởng trực tiếp đến trải nghiệm khám phá, nhưng việc tập trung vào thiết kế sản phẩm và vận hành sẽ có ưu điểm vượt trội hơn so với việc tận dụng lợi thế nền tảng.
 
-## 5. Các phương án thay thế và Đề xuất (Recommendation)
+## 5. Các phương án thay thế và Đề xuất
 
 | Phương án | Điểm phù hợp | Hạn chế trong bối cảnh Nép |
 |---|---|---|
@@ -41,4 +41,4 @@ Các điểm trên ảnh hưởng trực tiếp đến trải nghiệm khám ph�
 
 **Đề xuất:** Nép nên được xác định là một sản phẩm ưu tiên di động (Mobile-first) vì nhiệm vụ cốt lõi kết hợp bản đồ, vị trí và di chuyển thực tế. Native App là lựa chọn có cơ sở nếu nhóm ưu tiên trải nghiệm khám phá lặp lại và cần mức tích hợp hệ điều hành cao hơn. Tuy nhiên, trước khi có dữ liệu người dùng thực tế, chưa thể kết luận Native vượt trội PWA. Nếu cần xác thực luồng cốt lõi nhanh với chi phí thấp, PWA là phương án thử nghiệm hợp lý; nếu thử nghiệm cho thấy giới hạn của PWA làm giảm đáng kể tỷ lệ mở khóa hoặc khả năng tiếp tục hành trình, việc chuyển sang Native sẽ có cơ sở rõ ràng hơn.
 
-Các giả định cần kiểm chứng và tiêu chí quyết định giữa các nền tảng sẽ được trình bày trong phần [Giả định Cốt lõi](https://github.com/Musketeers-Party/Nep/wiki/Critical-Assumptions), [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan), và cập nhật tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) sau khi có kết quả khảo sát.
+Các giả định cần kiểm chứng và tiêu chí quyết định giữa các nền tảng sẽ được trình bày trong phần [Giả định Cốt lõi](https://github.com/Musketeers-Party/Nep/wiki/Critical-Assumptions), [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan), và cập nhật tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision).
