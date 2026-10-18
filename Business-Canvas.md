@@ -1,5 +1,3 @@
-> Cập nhật ngày 18/10/2026. Canvas phản ánh hướng sản phẩm **sau khi** xét bằng chứng. Mỗi ô ghi rõ: **[Bằng chứng]** là điều đã có dữ liệu (khảo sát, phỏng vấn), **[Giả định]** là điều chưa được kiểm chứng.
-
 ![Canvas Matrix 3x3](https://raw.githubusercontent.com/Musketeers-Party/Nep/bc991a7f1b4ddce04c9654e3799266163fce0904/.github/resources/canvas.jpeg)
 
 ## 1. Mối quan hệ cốt lõi
