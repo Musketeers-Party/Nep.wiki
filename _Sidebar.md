@@ -8,6 +8,7 @@
 - [🏠 Trang chủ](Home)
 - [🎯 Định hướng Sản phẩm](Project-Direction)
 - [📱 Lý do Phát triển Mobile](Mobile-Product-Rationale)
+- [💼 Business Model Canvas](Business-Canvas)
 
 ---
 
@@ -25,11 +26,9 @@
 ---
 
 ### 🚀 Thiết kế Sản phẩm & MVP
-- [💼 Business Model Canvas](Business-Canvas)
 - [🎯 Phạm vi & Ưu tiên MVP](MVP-Scope-and-Prioritization)
 - [📝 User Stories](User-Stories)
-- [🔀 Luồng Người dùng Cốt lõi)](Critical-User-Flows)
-
+- [🔀 Luồng Người dùng Cốt lõi](Critical-User-Flows)
 
 ---
 
