@@ -1,14 +1,14 @@
-## 1. Purpose and scope
+## 1. Mục đích và phạm vi
 
 Tài liệu này xác định vấn đề sản phẩm Nép hướng đến, nhóm người dùng mục tiêu, bối cảnh sử dụng và định hướng giải pháp ở giai đoạn hiện tại. Những phát biểu về nhu cầu và hành vi được trình bày như giả thuyết sản phẩm, trừ khi có bằng chứng cụ thể hỗ trợ. Các giả thuyết cần kiểm chứng, phương pháp thu thập bằng chứng và tiêu chí ra quyết định sẽ được quản lý chi tiết trong phần [Giả định Cốt lõi](https://github.com/Musketeers-Party/Nep/wiki/Critical-Assumptions), [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan), [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) của tài liệu dự án.
 
-## 2. Product overview
+## 2. Tổng quan sản phẩm
 
 Nép là ứng dụng khám phá đô thị dựa trên vị trí địa lý. Người dùng có thể để lại và tìm các lời nhắn ẩn danh gắn với tọa độ GPS. Lời nhắn chỉ mở khóa khi người dùng đến trong bán kính khoảng 15–20 m; mỗi lời nhắn tồn tại trong 24 giờ. Người dùng có thể đánh giá nội dung là Good hoặc Trap, tạo cơ chế phản hồi cộng đồng đối với các lời nhắn.
 
 So với trải nghiệm tìm kiếm địa điểm chỉ dựa trên thông tin hiển thị từ xa, Nép ưu tiên đề xuất một hành trình trong đó thông tin được khám phá tại địa điểm thực tế. Do đó, giá trị của sản phẩm phụ thuộc vào hai điều kiện: nội dung phải đủ hấp dẫn để thúc đẩy hành động di chuyển, và mật độ/chất lượng lời nhắn phải đủ để trải nghiệm không trở nên rỗng hoặc gây thất vọng.
 
-## 3. Problem definition
+## 3. Xác định vấn đề
 
 ### 3.1. Bối cảnh vấn đề
 
@@ -25,13 +25,13 @@ Vấn đề mà Nép đặt ra dựa trên một giả thuyết cụ thể: ngư
 | Nhu cầu tiềm năng | Có một lý do khám phá cụ thể, tương tác và gắn với địa điểm thật. | Là giả thuyết định hướng sản phẩm; chưa được xác nhận bằng hành vi sử dụng Nép. |
 | Hệ quả có thể có | Người dùng tiếp tục chọn lộ trình quen thuộc và ít thử các địa điểm chưa biết. | Cần kiểm chứng qua phỏng vấn hành vi và thử nghiệm thực địa. |
 
-### 3.3. Problem statement
+### 3.3. Phát biểu vấn đề
 
 **Người trẻ 18-30 tuổi sống, học hoặc làm việc tại TP.HCM và khu vực lân cận, khi tìm hoạt động hoặc địa điểm để khám phá trong thời gian rảnh và các chuyến đi thường ngày, có thể tiếp tục chọn những nơi quen thuộc vì các cách tìm kiếm hiện tại chưa luôn tạo đủ động lực để họ đến một nơi chưa biết hoặc khó đánh giá trước trải nghiệm tại đó.**
 
 Họ có thể cần một cách khám phá mang tính tương tác, khơi gợi tò mò và gắn với không gian thực tế, qua đó có lý do cụ thể để thử một điểm đến mới. Nép giả định rằng lời nhắn ẩn danh chỉ có thể mở khóa tại tọa độ sẽ cung cấp động lực đó; nhưng hiệu quả của cơ chế này cần được đánh giá bằng hành vi thực tế.
 
-## 4. Target users
+## 4. Người dùng mục tiêu
 
 ### 4.1. Định nghĩa nhóm mục tiêu
 
@@ -57,7 +57,7 @@ Một số người có thể chủ động tìm địa điểm mới thông qua
 
 Các chiều này có thể giao nhau; mục đích là phát hiện khác biệt về nhu cầu và rào cản, không phải khẳng định sẵn rằng mỗi nhóm có một nhu cầu riêng.
 
-## 5. Usage context and current alternatives
+## 5. Bối cảnh sử dụng và các giải pháp thay thế
 
 ### 5.1. Tình huống sử dụng cần ưu tiên nghiên cứu
 
@@ -83,9 +83,9 @@ Các phương án hiện tại cần được xem là lựa chọn thay thế c�
 
 **Trong tình huống nào các phương án hiện tại chưa đủ, và Nép có cung cấp một lợi ích bổ sung khiến người dùng thay đổi hành vi hay không?**
 
-So sánh chi tiết về chức năng và thị trường thuộc phần [Phân tích Giải pháp Hiện có](https://github.com/Musketeers-Party/Nep/wiki/Existing-Solutions-and-Alternatives).
+So sánh chi tiết về chức năng và thị trường thuộc phần [Phân tích các sản phẩm tương đồng](https://github.com/Musketeers-Party/Nep/wiki/Existing-Solutions-and-Alternatives).
 
-## 6. Product direction
+## 6. Định hướng sản phẩm
 
 ### 6.1. Định hướng
 
@@ -118,7 +118,7 @@ Trọng tâm hiện tại của Nép là kiểm tra xem cơ chế lời nhắn g
 
 Các câu hỏi về khả năng duy trì mật độ Gems, chất lượng nội dung, hiệu quả Good/Trap, mức độ quay lại và tính khả thi kinh doanh cần được xử lý trong các phần tương ứng của tài liệu dự án.
 
-## 7. Summary
+## 7. Tổng kết
 
 Nép nhắm đến người trẻ 18–30 tuổi sống, học hoặc làm việc tại TP.HCM và khu vực lân cận, có smartphone và internet khi ra ngoài. Vấn đề được đặt ra là khả năng thiếu một động lực đủ hấp dẫn để người dùng rời khỏi lựa chọn quen thuộc và khám phá một địa điểm chưa biết.
 
