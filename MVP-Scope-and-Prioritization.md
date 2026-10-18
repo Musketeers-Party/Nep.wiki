@@ -63,8 +63,8 @@ Nhóm không triển khai tất cả ý tưởng ngay từ đầu mà ưu tiên 
 ## 4. Ma trận Impact – Effort
 
 Để quyết định thứ tự ưu tiên, nhóm sử dụng hai tiêu chí:
-- **Impact (Tác động):** Mức độ ảnh hưởng của tính năng đến việc kiểm chứng giá trị cốt lõi A1 và đảm bảo an toàn cho người dùng.
-- **Effort (Nỗ lực):** Thời gian và công sức cần thiết để phát triển, kiểm thử và vận hành tính năng trong phạm vi đồ án.
+- **Impact:** Mức độ ảnh hưởng của tính năng đến việc kiểm chứng giá trị cốt lõi A1 và đảm bảo an toàn cho người dùng.
+- **Effort:** Thời gian và công sức cần thiết để phát triển, kiểm thử và vận hành tính năng trong phạm vi đồ án.
 
 *Effort trong bảng dưới đây là ước lượng ban đầu, chưa phải kết quả phân công hoặc cam kết về thời gian hoàn thành.*
 
