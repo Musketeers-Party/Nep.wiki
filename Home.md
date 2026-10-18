@@ -18,7 +18,7 @@ Dự án được phát triển trong khuôn khổ môn học Phát triển Ứn
 
 ## Liên kết Dự án
 *   **GitHub Repository:** [Musketeers-Party/Nep](https://github.com/Musketeers-Party/Nep)
-*   **GitHub Projects:** [Nep Projects](https://github.com/users/Musketeers-Party/projects) *(hoặc URL Project board cụ thể của bạn)*
+*   **GitHub Projects:** [Nep Projects](https://github.com/orgs/Musketeers-Party/projects/1)
 *   **GitHub Wiki:** [Nep Wiki](https://github.com/Musketeers-Party/Nep/wiki)
 *   **Figma Design:** `Sẽ có sau khi ra mắt sản phẩm`
 
