@@ -21,9 +21,6 @@
 ## 2. Giả định được chọn điều tra trước: A1
 
 > **A1.** Người trẻ 18–30 tuổi tại TP.HCM và khu vực lân cận sẵn sàng đi chệch khỏi lộ trình đang đi khoảng 100–300 m để đến một vị trí cụ thể và mở khóa một lời nhắn ẩn, và thực sự làm vậy khi có cơ hội.
-
-Đối chiếu với bốn yêu cầu của đề:
-
 | Yêu cầu | A1 đáp ứng thế nào |
 |---|---|
 | **Cụ thể** | Nêu rõ đối tượng (18–30 tuổi, TP.HCM và lân cận), hành vi (đi chệch lộ trình), khoảng cách (100–300 m) và kết quả (mở khóa lời nhắn) |
