@@ -25,11 +25,11 @@
 | Yêu cầu | A1 đáp ứng thế nào |
 |---|---|
 | **Cụ thể** | Nêu rõ đối tượng (18–30 tuổi, TP.HCM và lân cận), hành vi (đi chệch lộ trình), khoảng cách (100–300 m) và kết quả (mở khóa lời nhắn) |
-| **Kiểm chứng được** | Ý định đo được bằng khảo sát và phỏng vấn; hành vi thật đo được bằng thử nghiệm thực địa nhỏ (xem [Kế hoạch Thu thập Bằng chứng](Evidence-Plan)) |
+| **Kiểm chứng được** | Sửa thành chỉ đo được ý định bằng khảo sát và phỏng vấn ở giai đoạn này|
 | **Quan trọng với dự án** | Cơ chế cốt lõi của Nép (mở khóa lời nhắn trong bán kính 15–20 m) chỉ có giá trị nếu người dùng chịu di chuyển |
 | **Có thể làm đổi quyết định nếu sai** | Giữ nguyên cơ chế mở khóa; đặt Gems gần lộ trình quen của người dùng; hoặc xem lại việc ràng buộc mở khóa tại chỗ |
 
-**Không chọn vì dễ xác nhận.** A1 là một trong những giả định khó chứng minh nhất, vì chỉ hỏi người dùng thì chưa đủ; cần quan sát họ có thực sự đi hay không.
+**Không chọn vì dễ xác nhận.** A1 là một trong những giả định khó chứng minh nhất: khảo sát và phỏng vấn chỉ cho biết ý định tự khai, chưa cho biết người dùng có thực sự di chuyển hay không. Vì vậy kết quả của bước này chỉ được coi là bằng chứng sơ bộ.
 
 ### Vì sao chưa chọn các giả định khác trước
 
