@@ -25,18 +25,17 @@ Khuyến khích người dùng bước ra ngoài khám phá thế giới thực 
 Dự án được phát triển trong khuôn khổ môn học Phát triển Ứng dụng Di động, bao quát toàn bộ quy trình: khám phá sản phẩm, nghiên cứu, chiến lược, định nghĩa MVP và kế hoạch phát triển. Dự án tuân thủ phương pháp tiếp cận dựa trên bằng chứng (evidence-driven): mọi ý tưởng và giả định đều phải được kiểm chứng trước khi chốt tính năng.
 
 ## Liên kết Dự án
-
-*   **GitHub Repository:** [Add repository URL]
-*   **GitHub Projects:** [Add Project URL]
-*   **GitHub Wiki:** [Add Wiki URL]
-*   **Figma Design:** [Add Figma URL]
+*   **GitHub Repository:** [Musketeers-Party/Nep](https://github.com/Musketeers-Party/Nep)
+*   **GitHub Projects:** [Nep Projects](https://github.com/orgs/Musketeers-Party/projects/1)
+*   **GitHub Wiki:** [Nep Wiki](https://github.com/Musketeers-Party/Nep/wiki)
+*   **Figma Design:** `Sẽ có sau khi ra mắt sản phẩm`
 
 ## Đội ngũ
 
 *   **@IamPierrot** — Quản lý Dự án (PM) / Backend / QA & Testing
 *   **@Neygun** — Mobile Frontend / UI-UX / Phân tích Nghiệp vụ (BA)
-*   **@imumex** — Mobile Frontend / Phân tích Nghiệp vụ (BA)
-*   **@Chun** — Mobile Frontend / UI-UX
-*   **@A-72** — Mobile Frontend
+*   **@imumex** — Mobile Frontend / Phân tích Nghiệp vụ (BA) / Policy (up app lên store)
+*   **@Chun** — Mobile Frontend / UI-UX / Marketing
+*   **@A-72** — Mobile Frontend / Backend
 
 *(Vai trò của các thành viên có thể được điều chỉnh theo tiến độ và phạm vi phát triển).*
