@@ -1,7 +1,7 @@
 # Đánh giá Bằng chứng & Quyết định Sản phẩm
 
 > **Cập nhật:** 19/10/2026  
-> Đánh giá dựa trên khảo sát 70 phản hồi (28/09–12/10/2026) và 3 phỏng vấn (13/10/2026). Giả định và tiêu chí được đặt ở [Giả định Cốt lõi](Critical-Assumptions) và [Kế hoạch Thu thập Bằng chứng](Evidence-Plan). Quyết định hiện là đề xuất, cần nhóm xác nhận.
+> Đánh giá dựa trên khảo sát 70 phản hồi (28/09–12/10/2026) và 3 phỏng vấn (13/10/2026). Giả định và tiêu chí được đặt ở [Giả định Cốt lõi](Critical-Assumptions) và [Kế hoạch Thu thập Bằng chứng](Evidence-Plan).
 
 ## 1. Tổng hợp quyết định
 
