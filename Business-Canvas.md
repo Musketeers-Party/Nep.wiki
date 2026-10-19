@@ -1,5 +1,6 @@
 # Business Model Canvas
 
+> **Cập nhật:** 18/10/2026  
 > Phân tích mô hình kinh doanh của Nép theo khung Lean Canvas, xác định mối quan hệ giữa vấn đề, giải pháp, kênh tiếp cận và nguồn doanh thu. Nội dung sẽ được cập nhật sau mỗi vòng thử nghiệm thực địa.
 
 ![Canvas Matrix 3x3](https://raw.githubusercontent.com/Musketeers-Party/Nep/bc991a7f1b4ddce04c9654e3799266163fce0904/.github/resources/canvas.jpeg)

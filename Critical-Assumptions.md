@@ -1,46 +1,47 @@
 # Giả định Cốt lõi
 
-> Tài liệu này tổng hợp và đánh giá các giả định (assumptions) có thể ảnh hưởng nghiêm trọng đến tính khả thi của dự án Nép. Mọi nội dung trong danh sách này hiện tại hoàn toàn là **giả định cần được kiểm chứng**, không phải là các phát hiện đã được xác thực. Việc phát triển sản phẩm sẽ phụ thuộc vào kết quả thu thập được từ dữ liệu thực tế để chuyển đổi các giả định này thành quyết định chính thức.
+> **Cập nhật:** 19/10/2026  
+> Các giả định dưới đây được xác định trước khi thu thập dữ liệu. Mọi nội dung ở đây là **giả định cần kiểm chứng**, chưa phải phát hiện đã xác thực. Cách điều tra giả định được chọn nằm ở [Kế hoạch Thu thập Bằng chứng](Evidence-Plan); kết quả và quyết định nằm ở [Đánh giá Bằng chứng & Quyết định](Evidence-Evaluation-and-Product-Decision).
 
-## 1. Các Giả định Cốt lõi
+## 1. Các giả định quan trọng
 
-### 1.1. Tính khả thi trong môi trường vật lý
-*   **Độ chính xác GPS:** GPS trên các thiết bị di động phổ thông có đủ độ chính xác và ổn định để nhận diện người dùng trong bán kính 15–20 mét, ngay cả trong môi trường đô thị dày đặc (hẻm hẹp, chung cư cao tầng) mà không gây ra sai số làm gián đoạn trải nghiệm mở khóa.
-*   **Rào cản vật lý:** Người dùng sẵn sàng đánh đổi công sức, đi bộ chệch khỏi lộ trình thông thường (khoảng 200m – 300m) để tiếp cận chính xác tọa độ yêu cầu nhằm mở khóa một thông điệp bí ẩn.
+**Tác động** là hậu quả với sản phẩm nếu giả định sai. **Độ bất định** là mức thiếu dữ liệu từ người dùng mục tiêu tại thời điểm xác định giả định.
 
-### 1.2. Bài toán Khởi đầu
+| ID | Giả định | Nhóm | Tác động nếu sai | Độ bất định |
+|---|---|---|---|---|
+| A1 | Người trẻ 18–30 tuổi sẵn sàng đi chệch khỏi lộ trình đang đi khoảng 100–300 m để đến một vị trí cụ thể và mở khóa một lời nhắn ẩn, và thực sự làm vậy khi có cơ hội | Người dùng chấp nhận quy trình đề xuất | **Rất cao**: cơ chế mở khóa tại chỗ không tạo ra hành vi sản phẩm cần | **Cao** |
+| A2 | Các cách tìm chỗ mới hiện nay (review mạng xã hội, bản đồ, bạn bè) chưa đủ đáng tin hoặc chưa đủ hấp dẫn, khiến người trẻ gặp trải nghiệm không như kỳ vọng hoặc ngại thử nơi lạ | Người dùng thực sự gặp vấn đề; giải pháp hiện có chưa đủ | Cao: không có khoảng trống để Nép lấp | **Cao** |
+| A3 | Người trẻ 18–30 tuổi tại TP.HCM thường xuyên tìm địa điểm hoặc hoạt động mới (khoảng vài lần mỗi tháng trở lên) | Vấn đề xảy ra đủ thường xuyên; hành vi hiện tại | Cao: không có đủ tình huống để dùng ứng dụng | **Trung bình** |
+| A4 | Sự tò mò về một nơi ẩn mạnh hơn thói quen đến nơi quen thuộc | Hành vi hiện tại; giải pháp hiện có chưa đủ | Cao: không có động lực để rời lựa chọn quen thuộc | **Cao** |
+| A5 | Người dùng thấy an toàn khi đi theo tọa độ lạ | Người dùng chấp nhận quy trình đề xuất | Cao: người dùng không dám đi, đặc biệt buổi tối hoặc nơi vắng | **Cao** |
+| A6 | Lời nhắn từ người lạ đáng tin và đáng công đi đến | Tính năng tạo giá trị | Trung bình–cao: nội dung không đủ hấp dẫn hoặc làm mất niềm tin | **Cao** |
+| A7 | Vòng đời 24 giờ làm tăng động lực khám phá | Tính năng tạo giá trị | Trung bình: bỏ hoặc đổi thời hạn không làm hỏng cơ chế chính | **Cao** |
+| A8 | Người dùng chấp nhận cấp quyền vị trí khi app đang mở | Dữ liệu và tài nguyên có thể tiếp cận | Trung bình: thiếu quyền thì không thể mở khóa | **Trung bình** |
 
-`Vạn sự khởi đầu nan, gian nan bắt đầu nản`
+## 2. Giả định được chọn điều tra trước: A1
 
-*   **Giá trị ban đầu:** Những người dùng đầu tiên (early adopters) vẫn sẽ tìm thấy động lực để mở ứng dụng, tương tác và chủ động ghim các "Gems" (lời nhắn) mới tại khu vực của họ, ngay cả khi bản đồ ban đầu gần như trống rỗng và có rất ít nội dung để khám phá.
-*   **Sự kiên nhẫn:** Người dùng sẽ không xóa ứng dụng ngay trong tuần đầu tiên nếu họ không tìm thấy bất kỳ lời nhắn nào xung quanh vị trí của mình.
+> **A1.** Người trẻ 18–30 tuổi tại TP.HCM và khu vực lân cận sẵn sàng đi chệch khỏi lộ trình đang đi khoảng 100–300 m để đến một vị trí cụ thể và mở khóa một lời nhắn ẩn, và thực sự làm vậy khi có cơ hội.
 
-### 1.3. Giao tiếp và Tương tác
-*   **Kiểm duyệt cộng đồng:** Cơ chế đánh giá (Good/Trap) kết hợp với vòng đời 24 giờ là đủ mạnh để cộng đồng tự điều chỉnh chất lượng nội dung, loại bỏ các tin nhắn rác mà không cần hệ thống kiểm duyệt bằng AI hoặc con người phức tạp.
+Đối chiếu với bốn yêu cầu của đề:
 
-### 1.4. Động lực, An toàn và Quyền riêng tư (Motivation, Safety & Privacy)
-*   **Động lực khám phá:** Sự tò mò về một địa điểm "ẩn" mạnh hơn thói quen đi đến các quán cà phê hoặc tuyến đường quen thuộc vào dịp cuối tuần.
-*   **An toàn vật lý:** Người dùng cảm thấy an toàn khi đi bộ đến các tọa độ chưa từng biết do người lạ chỉ định trên bản đồ, đặc biệt là vào buổi tối hoặc tại các khu vực vắng vẻ.
-*   **Quyền riêng tư:** Người dùng tin tưởng ứng dụng và sẵn sàng cấp quyền theo dõi vị trí (Location - Always On/While Using) vì ứng dụng đảm bảo tính ẩn danh và dữ liệu lời nhắn sẽ tự động biến mất sau 24 giờ.
+| Yêu cầu | A1 đáp ứng thế nào |
+|---|---|
+| **Cụ thể** | Nêu rõ đối tượng (18–30 tuổi, TP.HCM và lân cận), hành vi (đi chệch lộ trình), khoảng cách (100–300 m) và kết quả (mở khóa lời nhắn) |
+| **Kiểm chứng được** | Ý định đo được bằng khảo sát và phỏng vấn; hành vi thật đo được bằng thử nghiệm thực địa nhỏ (xem [Kế hoạch Thu thập Bằng chứng](Evidence-Plan)) |
+| **Quan trọng với dự án** | Cơ chế cốt lõi của Nép (mở khóa lời nhắn trong bán kính 15–20 m) chỉ có giá trị nếu người dùng chịu di chuyển |
+| **Có thể làm đổi quyết định nếu sai** | Giữ nguyên cơ chế mở khóa; đặt Gems gần lộ trình quen của người dùng; hoặc xem lại việc ràng buộc mở khóa tại chỗ |
 
-## 2. Đánh giá Mức độ Tác động và Độ bất định
+**Không chọn vì dễ xác nhận.** A1 là một trong những giả định khó chứng minh nhất, vì chỉ hỏi người dùng thì chưa đủ; cần quan sát họ có thực sự đi hay không.
 
-Bảng dưới đây ước tính mức độ Tác động (Hậu quả nếu giả định sai) và Độ bất định (Mức độ thiếu dữ liệu thực tế hiện tại), từ đó đưa ra thứ tự ưu tiên kiểm chứng.
+### Vì sao chưa chọn các giả định khác trước
 
-| ID | Nhóm Giả định | Giả định cụ thể | Tác động | Độ bất định | Mức độ Ưu tiên |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **A1** | **Vật lý** | Người dùng sẵn sàng đi chệch lộ trình 200m - 300m để mở khóa. | Rất Cao | Cao | **1 (Cao nhất)** |
-| **A2** | **Cold-start** | Người dùng mới vẫn tương tác dù bản đồ có rất ít "Gems". | Rất Cao | Cao | **2 (Cao)** |
-| **A3** | **Vật lý** | Sai số GPS đô thị không làm hỏng cơ chế mở khóa bán kính 20m. | Cao | Trung bình | **3 (Trung bình)** |
-| **A4** | **Giao tiếp** | Hệ thống kiểm duyệt chất lượng cao. | Cao | Trung bình | **4 (Trung bình)** |
-| **A5** | **An toàn** | Người dùng cảm thấy an toàn khi đi theo tọa độ lạ. | Cao | Cao | **5 (Trung bình)** |
-| **A6** | **Quyền riêng tư**| Người dùng sẵn sàng cấp quyền Location để chơi game. | Trung bình | Thấp | **6 (Thấp)** |
+| Giả định | Lý do |
+|---|---|
+| A2, A3 | Có thể hỏi qua hành vi và trải nghiệm đã xảy ra trong quá khứ, nên tự khai đáng tin hơn ý định tương lai như A1; được hỏi ngay trong khảo sát. A2 cũng đã có phân tích giải pháp hiện có hỗ trợ |
+| A4 | Quá rộng và khó đo trực tiếp; A1 là cách đo A4 bằng một hành vi cụ thể |
+| A5 | Tác động cao nhưng nếu sai có thể xử lý bằng thiết kế (điểm công cộng, báo cáo, đi nhóm); nếu A1 sai thì cơ chế chính phải đổi |
+| A6 | Chỉ có ý nghĩa nếu người dùng chịu đi (A1 đúng) |
+| A7 | Nếu sai, chỉ cần đổi thời hạn lời nhắn |
+| A8 | Tác động trung bình, câu hỏi đơn giản nên hỏi kèm trong khảo sát |
 
-## 3. Lý giải Thứ tự Ưu tiên (Prioritization Rationale)
-
-Các giả định được ưu tiên kiểm chứng dựa trên nguyên tắc: **"Nếu giả định này sai, sản phẩm có thể bị hủy bỏ hoặc phải thay đổi hoàn toàn kiến trúc cốt lõi."**
-
-1.  **Ưu tiên 1 (A1 - Sẵn sàng di chuyển):** Đây là rủi ro sống còn của ứng dụng. Nếu sự tò mò không đủ để thắng được sự lười biếng vật lý, cơ chế "Geo-locked" sẽ thất bại hoàn toàn. Cần test ngay bằng các khảo sát đo lường cam kết thực tế hoặc Painted Door Test.
-2.  **Ưu tiên 2 (A2 - Khởi động lạnh):** Nếu không giải quyết được vấn đề bản đồ trống trong tuần đầu ra mắt, dự án sẽ không bao giờ có cơ hội đạt được lượng người dùng đủ lớn để kích hoạt cơ chế "Kiểm duyệt cộng đồng" (A4). Cần thử nghiệm bằng việc seeding thủ công một khu vực cụ thể (VD: Làng Đại học).
-3.  **Ưu tiên 3 (A3 - Sai số GPS):** Đây là một rào cản kỹ thuật cứng. Nếu phần cứng di động không đáp ứng được trong môi trường hẻm hẹp ở Việt Nam, đội ngũ phải nhanh chóng mở rộng bán kính mở khóa (từ 20m lên 50m hoặc 100m) trước khi bắt tay vào code các module khác.
-4.  **Các ưu tiên sau (A4, A5, A6):** Các rủi ro về giao tiếp, tính an toàn và cấp quyền vị trí vẫn quan trọng, nhưng có thể được giải quyết và điều chỉnh dần dần (iterate) trong quá trình phát triển MVP hoặc bằng cách bổ sung thêm các điều khoản/cảnh báo trên giao diện ứng dụng. Cần kiểm chứng thông qua các bản thử nghiệm Prototype với người dùng thực.
+Các giả định này vẫn được hỏi trong cùng khảo sát và phỏng vấn; A1 là giả định quyết định cách đánh giá kết quả.

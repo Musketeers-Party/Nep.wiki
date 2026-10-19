@@ -1,8 +1,7 @@
 # Phân tích Giải pháp Hiện có
 
+> **Cập nhật:** 18/10/2026  
 > Tài liệu này phân tích năm sản phẩm và cơ chế tương tác tiêu biểu liên quan đến không gian bài toán của Nép (định vị địa lý, khám phá đô thị và giao tiếp bất đồng bộ), từ đó xác định các điểm kế thừa, hạn chế cần khắc phục và định vị khác biệt của Nép.
-
----
 
 ## 1. Bảng Phân tích Chi tiết các giải pháp đã có
 
@@ -45,4 +44,5 @@
 ---
 
 ## Kết luận
+
 Nép không sao chép nguyên mẫu của bất kỳ ứng dụng nào, mà chắt lọc những cơ chế tương tác hiệu quả nhất từ game và mạng xã hội để giải quyết bài toán: **tạo ra một lý do đủ hấp dẫn để người trẻ bước ra ngoài khám phá không gian đô thị quanh mình.**

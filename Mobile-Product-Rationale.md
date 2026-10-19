@@ -1,5 +1,6 @@
 # Lý do Phát triển Mobile
 
+> **Cập nhật:** 18/10/2026  
 > Tài liệu này giải thích tại sao Nép được phát triển dưới dạng ứng dụng di động, phân tích sự phù hợp giữa nền tảng và nhu cầu sử dụng, đánh giá các phương án thay thế và xác định các ràng buộc cần cân nhắc. Các giả định về hành vi người dùng sẽ được kiểm chứng qua [Nghiên cứu Người dùng & Thị trường](https://github.com/Musketeers-Party/Nep/wiki/User-and-Market-Research).
 
 ## 1. Tại sao là Mobile?

@@ -1,5 +1,6 @@
 # Phạm vi & Ưu tiên MVP
 
+> **Cập nhật:** 18/10/2026  
 > Tài liệu này xác định phạm vi tính năng của MVP, thứ tự ưu tiên theo Impact–Effort, các rủi ro cần kiểm chứng và tiêu chí đánh giá thành công. MVP được thiết kế để kiểm chứng giả định A1 — liệu người dùng có sẵn sàng di chuyển thực tế để mở khóa lời nhắn không — và cung cấp dữ liệu để quyết định hướng phát triển tiếp theo.
 
 ## 1. Mục tiêu người dùng và luồng giá trị
@@ -160,7 +161,7 @@ Trong giai đoạn MVP, Nép sẽ tập trung vào ba phần chính: **khám ph�
 
 Những tính năng chưa thực sự cần thiết sẽ được để lại cho các giai đoạn sau. Cách tiếp cận này giúp nhóm tập trung nguồn lực vào các giả định quan trọng nhất, thử nghiệm sản phẩm với người dùng thật và sử dụng kết quả thu được để quyết định hướng phát triển tiếp theo.
 
-> **Cập nhật:** 18/10/2026  
-> MVP được xây dựng dựa trên kết quả tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) và các User Story trong tài liệu [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories).
->
+---
+
+> **Ghi chú:** MVP được xây dựng dựa trên kết quả tại [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision) và các User Story trong tài liệu [User Stories](https://github.com/Musketeers-Party/Nep/wiki/User-Stories).  
 > *Lưu ý: Effort trong tài liệu hiện tại chỉ là ước lượng ban đầu, cần team Frontend xác nhận lại.*

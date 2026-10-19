@@ -1,7 +1,7 @@
 # Định hướng Sản phẩm
 
+> **Cập nhật:** 18/10/2026  
 > Tài liệu này xác định vấn đề sản phẩm Nép hướng đến, nhóm người dùng mục tiêu, bối cảnh sử dụng và định hướng giải pháp ở giai đoạn hiện tại. Những phát biểu về nhu cầu và hành vi được trình bày như giả thuyết sản phẩm, trừ khi có bằng chứng cụ thể hỗ trợ. Các giả thuyết cần kiểm chứng và tiêu chí ra quyết định sẽ được quản lý chi tiết trong [Giả định Cốt lõi](https://github.com/Musketeers-Party/Nep/wiki/Critical-Assumptions), [Kế hoạch Thu thập Bằng chứng](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Plan) và [Đánh giá Bằng chứng & Quyết định](https://github.com/Musketeers-Party/Nep/wiki/Evidence-Evaluation-and-Product-Decision).
-
 
 ## 1. Tổng quan sản phẩm
 
