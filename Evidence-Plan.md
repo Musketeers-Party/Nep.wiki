@@ -1,7 +1,7 @@
 # Kế hoạch Thu thập Bằng chứng
 
 > **Cập nhật:** 19/10/2026  
-> Kế hoạch này được lập trước khi thu thập dữ liệu. Kết quả và quyết định nằm ở [Đánh giá Bằng chứng & Quyết định](Evidence-Evaluation-and-Product-Decision). Danh sách các giả định nằm ở [Giả định Cốt lõi](Critical-Assumptions).
+> Kết quả và quyết định nằm ở [Đánh giá Bằng chứng & Quyết định](Evidence-Evaluation-and-Product-Decision). Danh sách các giả định nằm ở [Giả định Cốt lõi](Critical-Assumptions).
 
 ## 1. Giả định được điều tra
 
