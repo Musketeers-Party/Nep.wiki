@@ -26,9 +26,9 @@
 
 **Hạn chế còn lại.** Toàn bộ là ý định tự khai về một ý tưởng chưa có sản phẩm. Mẫu 84% sinh viên, 89% tuổi 18–22, tuyển theo mạng lưới quen biết. Có khoảng cách giữa ý định (63%) và hành vi quá khứ (60% chưa từng cất công).
 
-**Quyết định: Investigate further.** Theo tiêu chí đã đặt, khảo sát đạt mức ủng hộ sơ bộ về ý định, nhưng không đủ để kết luận người dùng sẽ thực sự di chuyển. Bước tiếp theo là kiểm chứng hành vi bằng thử nghiệm thực địa nhỏ: đặt vài Gems do nhóm viết (gắn nhãn) tại khu vực hẹp, giao cho người tham gia ở khoảng cách khoảng 100, 200 và 300 m, rồi quan sát họ có đến không.
+**Quyết định: Investigate further.** Theo tiêu chí đã đặt, khảo sát đạt mức ủng hộ sơ bộ về ý định, nhưng không đủ để kết luận người dùng sẽ thực sự di chuyển.
 
-**Điều thay đổi trong dự án.** Nhóm không coi cơ chế mở khóa theo vị trí và bán kính khoảng cách là đã được chứng minh, và bổ sung bước kiểm chứng hành vi trước khi chốt khoảng cách đặt Gems.
+**Điều thay đổi trong dự án.** nhóm xem việc người dùng thực sự di chuyển là một giả thuyết của MVP, chưa phải điều đã được chứng minh.
 
 ## 3. A2. Các cách tìm chỗ mới hiện nay chưa đủ đáng tin hoặc hấp dẫn
 
