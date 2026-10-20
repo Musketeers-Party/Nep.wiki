@@ -26,7 +26,7 @@
 | Yêu cầu | A1 đáp ứng thế nào |
 |---|---|
 | **Cụ thể** | Nêu rõ đối tượng (18–30 tuổi, TP.HCM và lân cận), hành vi (đi chệch lộ trình), khoảng cách (100–300 m) và kết quả (mở khóa lời nhắn) |
-| **Kiểm chứng được** | Sửa thành chỉ đo được ý định bằng khảo sát và phỏng vấn ở giai đoạn này|
+| **Kiểm chứng được** | Ở giai đoạn này chỉ kiểm chứng được ý định và hành vi quá khứ qua khảo sát và phỏng vấn|
 | **Quan trọng với dự án** | Cơ chế cốt lõi của Nép (mở khóa lời nhắn trong bán kính 15–20 m) chỉ có giá trị nếu người dùng chịu di chuyển |
 | **Có thể làm đổi quyết định nếu sai** | Giữ nguyên cơ chế mở khóa; đặt Gems gần lộ trình quen của người dùng; hoặc xem lại việc ràng buộc mở khóa tại chỗ |
 
