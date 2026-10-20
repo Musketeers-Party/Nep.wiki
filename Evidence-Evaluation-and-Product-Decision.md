@@ -14,6 +14,7 @@
 | A5 | Người dùng thấy an toàn khi đi theo tọa độ lạ | **Reject** giả định; **Revise** hướng sản phẩm |
 | A6 | Lời nhắn từ người lạ đáng tin và đáng công đi đến | **Investigate further** |
 | A7 | Vòng đời 24 giờ làm tăng động lực | **Revise** |
+| A8 | Người dùng chấp nhận cấp quyền vị trí khi app đang mở | **Keep** |
 
 ## 2. A1. Sẵn sàng đi chệch lộ trình để mở khóa lời nhắn
 
@@ -105,6 +106,18 @@
 **Quyết định: Revise.** Giữ ý tưởng lời nhắn có thời hạn nhưng không coi 24 giờ là đúng.
 
 **Điều thay đổi trong dự án.** Thời hạn lời nhắn không cố định cứng ở 24 giờ; MVP cấu hình thời hạn ở phía hệ thống để thử các biến thể (R7).
+
+## 9. A8. Chấp nhận cấp quyền vị trí khi app đang mở
+
+**Phát hiện.**
+- 74% (52/70) chỉ chấp nhận chia sẻ vị trí khi app đang mở.
+- Số còn lại chia giữa "luôn luôn" và "không chia sẻ".
+
+**Hạn chế còn lại.** Tự khai; chưa quan sát hành vi cấp quyền thực tế.
+
+**Quyết định: Keep.**
+
+**Điều thay đổi trong dự án.** MVP chỉ định vị khi app đang mở, không có định vị nền (R3).
 
 ## 10. Từ bằng chứng đến yêu cầu
 
