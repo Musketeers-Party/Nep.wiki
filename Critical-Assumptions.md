@@ -17,7 +17,6 @@
 | A5 | Người dùng thấy an toàn khi đi theo tọa độ lạ | Người dùng chấp nhận quy trình đề xuất | Cao: người dùng không dám đi, đặc biệt buổi tối hoặc nơi vắng | **Cao** |
 | A6 | Lời nhắn từ người lạ đáng tin và đáng công đi đến | Tính năng tạo giá trị | Trung bình–cao: nội dung không đủ hấp dẫn hoặc làm mất niềm tin | **Cao** |
 | A7 | Vòng đời 24 giờ làm tăng động lực khám phá | Tính năng tạo giá trị | Trung bình: bỏ hoặc đổi thời hạn không làm hỏng cơ chế chính | **Cao** |
-| A8 | Người dùng chấp nhận cấp quyền vị trí khi app đang mở | Dữ liệu và tài nguyên có thể tiếp cận | Trung bình: thiếu quyền thì không thể mở khóa | **Trung bình** |
 
 ## 2. Giả định được chọn điều tra trước: A1
 
@@ -41,6 +40,5 @@
 | A5 | Tác động cao nhưng nếu sai có thể xử lý bằng thiết kế (điểm công cộng, báo cáo, đi nhóm); nếu A1 sai thì cơ chế chính phải đổi |
 | A6 | Chỉ có ý nghĩa nếu người dùng chịu đi (A1 đúng) |
 | A7 | Nếu sai, chỉ cần đổi thời hạn lời nhắn |
-| A8 | Tác động trung bình, câu hỏi đơn giản nên hỏi kèm trong khảo sát |
 
 Các giả định này vẫn được hỏi trong cùng khảo sát và phỏng vấn; A1 là giả định quyết định cách đánh giá kết quả.
