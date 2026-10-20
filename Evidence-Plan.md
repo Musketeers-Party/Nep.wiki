@@ -14,28 +14,20 @@
 - Kết quả có thể làm đổi quyết định sản phẩm: giữ nguyên cơ chế mở khóa, đặt Gems gần lộ trình quen của người dùng, hoặc xem lại việc ràng buộc mở khóa tại chỗ.
 - Đây là giả định có tác động lớn nhất và chưa có dữ liệu nào từ người dùng mục tiêu.
 
-## 3. Bằng chứng đã có
-
-| Bằng chứng | Loại | Giới hạn |
-|---|---|---|
-| Pokémon GO: bắt buộc đến vị trí để tương tác, tạo hành vi di chuyển quy mô lớn | Phân tích giải pháp tương tự | Có phần thưởng game hóa; không chứng minh lời nhắn ẩn đủ hấp dẫn |
-| Geocaching: có cộng đồng sẵn sàng đi tìm vật giấu tại tọa độ | Phân tích giải pháp tương tự | Cộng đồng nhỏ, động lực chuyên biệt, không phải khám phá thường nhật |
-| Ý kiến nội bộ của nhóm | Giả thuyết | Không phải dữ liệu từ người dùng mục tiêu |
-
-## 4. Điều còn bất định
+## 3. Điều còn bất định
 
 - Người trẻ thực sự đi hay chỉ nói là sẽ đi.
 - Quãng đường nào là điểm gãy: 100, 200 hay 300 m.
 - Điều gì khiến họ đi hoặc không đi: tò mò, phần thưởng, bạn bè, thời tiết, an toàn.
 - Kết quả có khác giữa sinh viên và người đi làm hay không.
 
-## 5. Câu hỏi nghiên cứu
+## 4. Câu hỏi nghiên cứu
 
 - **RQ1.** Người trẻ nói họ sẵn sàng đi chệch lộ trình bao xa để mở khóa một lời nhắn ẩn, và trong điều kiện nào?
 - **RQ2.** Họ đã từng đi chệch lộ trình để thử một nơi chưa biết chưa, và vì lý do gì?
 - **RQ3.** Điều gì thúc đẩy hoặc cản trở họ (động cơ, an toàn, người đi cùng, thời tiết)?
 
-## 6. Phương pháp
+## 5. Phương pháp
 
 Kết hợp hai phương pháp bổ sung nhau.
 
@@ -45,24 +37,24 @@ Kết hợp hai phương pháp bổ sung nhau.
 
 **Hạn chế đã biết trước:** khảo sát chỉ cho ý định tự khai, không cho hành vi thật; phỏng vấn có mẫu nhỏ. Vì vậy kết quả của bước này chỉ là bằng chứng sơ bộ về ý định.
 
-## 7. Người tham gia
+## 6. Người tham gia
 
 - **Đối tượng:** người 18–30 tuổi sống, học hoặc làm việc quanh TP.HCM, có smartphone.
 - **Cách tuyển:** qua mạng lưới quen biết của các thành viên nhóm và một kênh chia sẻ khác; ghi lại nguồn tuyển.
 - **Quy mô:** không đặt ngưỡng số phản hồi cố định cho khảo sát; phỏng vấn dự kiến 5–8 người.
 - **Thiên lệch đã biết trước:** tuyển theo mạng lưới nên mẫu dễ nghiêng về sinh viên và nhóm tuổi trẻ, người đi làm có thể ít.
 
-## 8. Bằng chứng nào sẽ ủng hộ giả định
+## 7. Bằng chứng nào sẽ ủng hộ giả định
 
 - **Khảo sát:** đa số chọn mức sẵn sàng đi từ khoảng 100–300 m trở lên (không phải "không đi lệch đường"); khoảng 40% trở lên hứng thú đi bộ đến vị trí thật; không có mâu thuẫn lớn với hành vi quá khứ.
 - **Phỏng vấn:** phần lớn kể được lần đã đi chệch lộ trình để thử một nơi mới, với lý do tương tự.
 
-## 9. Bằng chứng nào sẽ thách thức giả định
+## 8. Bằng chứng nào sẽ thách thức giả định
 
 - **Khảo sát:** đa số chọn dưới 100 m hoặc không đi lệch đường; hoặc dưới khoảng 25% hứng thú đi bộ đến vị trí thật.
 - **Phỏng vấn:** hầu như không ai kể được lần đi chệch lộ trình vì lý do khám phá.
 
-## 10. Kết quả khiến câu hỏi chưa được giải quyết
+## 9. Kết quả khiến câu hỏi chưa được giải quyết
 
 - Phân bố câu trả lời lẫn lộn, không có xu hướng rõ.
 - Mẫu lệch xa đối tượng mục tiêu.
