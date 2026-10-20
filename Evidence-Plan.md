@@ -73,8 +73,7 @@ Kết hợp hai phương pháp bổ sung nhau.
 
 - Một nhóm có **dưới 30 người** trả lời: **Investigate further** cho nhóm đó.
 - Mọi trường hợp không rơi vào ô nào: **Investigate further**.
-- **Keep** nghĩa là đủ cơ sở để vào giai đoạn MVP, không phải bằng chứng hành vi thực tế. Khảo sát chỉ đo ý định tự khai và hành vi quá khứ; hành vi thật được đo ở mục 12.
-- A1 và A4 có thể dùng chung một số câu hỏi. Khi báo cáo, ghi rõ hai giả định dùng chung bằng chứng, không tính như hai nguồn độc lập.
+- **Keep** nghĩa là đủ cơ sở để vào giai đoạn MVP, không phải bằng chứng hành vi thực tế. Khảo sát chỉ đo ý định tự khai và hành vi quá khứ.
 
 ### 10.3. Ngưỡng
 
