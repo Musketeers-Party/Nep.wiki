@@ -1,11 +1,12 @@
 # Giả định Cốt lõi
 
 > **Cập nhật:** 19/10/2026  
-> Các giả định dưới đây được xác định trước khi thu thập dữ liệu. Mọi nội dung ở đây là **giả định cần kiểm chứng**, chưa phải phát hiện đã xác thực. Cách điều tra giả định được chọn nằm ở [Kế hoạch Thu thập Bằng chứng](Evidence-Plan); kết quả và quyết định nằm ở [Đánh giá Bằng chứng & Quyết định](Evidence-Evaluation-and-Product-Decision).
+> Mọi nội dung ở đây là **giả định cần kiểm chứng**. Cách điều tra giả định được chọn nằm ở [Kế hoạch Thu thập Bằng chứng](Evidence-Plan); kết quả và quyết định nằm ở [Đánh giá Bằng chứng & Quyết định](Evidence-Evaluation-and-Product-Decision).
 
 ## 1. Các giả định quan trọng
 
-**Tác động** là hậu quả với sản phẩm nếu giả định sai. **Độ bất định** là mức thiếu dữ liệu từ người dùng mục tiêu tại thời điểm xác định giả định.
+**Tác động** là hậu quả với sản phẩm nếu giả định sai. 
+**Độ bất định** là mức thiếu dữ liệu từ người dùng mục tiêu tại thời điểm xác định giả định.
 
 | ID | Giả định | Nhóm | Tác động nếu sai | Độ bất định |
 |---|---|---|---|---|
@@ -29,7 +30,7 @@
 | **Quan trọng với dự án** | Cơ chế cốt lõi của Nép (mở khóa lời nhắn trong bán kính 15–20 m) chỉ có giá trị nếu người dùng chịu di chuyển |
 | **Có thể làm đổi quyết định nếu sai** | Giữ nguyên cơ chế mở khóa; đặt Gems gần lộ trình quen của người dùng; hoặc xem lại việc ràng buộc mở khóa tại chỗ |
 
-**Không chọn vì dễ xác nhận.** A1 là một trong những giả định khó chứng minh nhất: khảo sát và phỏng vấn chỉ cho biết ý định tự khai, chưa cho biết người dùng có thực sự di chuyển hay không. Vì vậy kết quả của bước này chỉ được coi là bằng chứng sơ bộ.
+**A1 là một trong những giả định khó chứng minh nhất:** khảo sát và phỏng vấn chỉ cho biết ý định tự khai, chưa cho biết người dùng có thực sự di chuyển hay không. Vì vậy kết quả của bước này chỉ được coi là bằng chứng sơ bộ.
 
 ### Vì sao chưa chọn các giả định khác trước
 
